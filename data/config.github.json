@@ -24,10 +24,6 @@
       "tech-blog": {
         "threshold": 4.0,
         "topic_dedup": false
-      },
-      "finance-news": {
-        "threshold": 7.0,
-        "topic_dedup": true
       }
     }
   },
@@ -70,42 +66,60 @@
         "type": "user_events",
         "username": "torvalds",
         "enabled": true,
-        "profile": "auto"
+        "profile": [
+          "tech-news",
+          "tech-blog"
+        ]
       },
       {
         "type": "repo_releases",
         "owner": "rust-lang",
         "repo": "rust",
         "enabled": true,
-        "profile": "auto"
+        "profile": [
+          "tech-news",
+          "tech-blog"
+        ]
       },
       {
         "type": "repo_releases",
         "owner": "ziglang",
         "repo": "zig",
         "enabled": true,
-        "profile": "auto"
+        "profile": [
+          "tech-news",
+          "tech-blog"
+        ]
       },
       {
         "type": "repo_releases",
         "owner": "neovim",
         "repo": "neovim",
         "enabled": true,
-        "profile": "auto"
+        "profile": [
+          "tech-news",
+          "tech-blog"
+        ]
       },
       {
         "type": "repo_releases",
         "owner": "rapidly-tech",
         "repo": "rapidly",
         "enabled": true,
-        "profile": "auto"
+        "profile": [
+          "tech-news",
+          "tech-blog"
+        ]
       },
       {
         "type": "repo_releases",
         "owner": "YD4223",
         "repo": "aihub",
         "enabled": true,
-        "profile": "auto"
+        "profile": [
+          "tech-news",
+          "tech-blog"
+        ]
       }
     ],
     "hackernews": {
@@ -139,14 +153,6 @@
         "content_extractor": "trafilatura"
       },
       {
-        "name": "CNBC Finance",
-        "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
-        "enabled": true,
-        "category": "finance",
-        "profile": "finance-news",
-        "content_extractor": "trafilatura"
-      },
-      {
         "name": "Semianalysis",
         "url": "https://newsletter.semianalysis.com/feed",
         "enabled": true,
@@ -155,381 +161,513 @@
       },
       {
         "name": "LWN.net",
-        "url": "https://lwn.net/headlines/full_text?key=${LWN_KEY}",
-        "enabled": false,
-        "category": "linux-kernel",
-        "profile": "tech-news"
-      },
-      {
-        "name": "LWN.net",
         "url": "https://lwn.net/headlines/rss",
         "enabled": true,
         "category": "systems",
-        "profile": "auto"
+        "profile": [
+          "tech-news",
+          "tech-blog"
+        ]
       },
       {
         "name": "新智元",
         "url": "https://wechat2rss.xlab.app/feed/ede30346413ea70dbef5d485ea5cbb95cca446e7.xml",
         "enabled": true,
         "category": "ai_ml",
-        "profile": "auto"
+        "profile": [
+          "tech-news",
+          "tech-blog"
+        ]
       },
       {
         "name": "GitHub Trending - Daily",
         "url": "https://mshibanern.github.io/GitHubTrendingRSS/daily/all.xml",
         "enabled": true,
         "category": "dev_ecosystem",
-        "profile": "auto"
+        "profile": [
+          "tech-news",
+          "tech-blog"
+        ]
       },
       {
         "name": "GitHub Blog",
         "url": "https://github.blog/feed/",
         "enabled": true,
         "category": "dev_ecosystem",
-        "profile": "auto"
+        "profile": [
+          "tech-news",
+          "tech-blog"
+        ]
       },
       {
         "name": "The Pragmatic Engineer",
         "url": "https://newsletter.pragmaticengineer.com/feed",
         "enabled": true,
         "category": "general",
-        "profile": "auto"
+        "profile": [
+          "tech-news",
+          "tech-blog"
+        ]
       },
       {
         "name": "Anavem.com",
         "url": "https://www.anavem.com/en/rss.xml",
         "enabled": true,
         "category": "general",
-        "profile": "auto"
+        "profile": [
+          "tech-news",
+          "tech-blog"
+        ]
       },
       {
         "name": "量子位",
         "url": "https://wechat2rss.xlab.app/feed/7131b577c61365cb47e81000738c10d872685908.xml",
         "enabled": true,
         "category": "ai_ml",
-        "profile": "auto"
+        "profile": [
+          "tech-news",
+          "tech-blog"
+        ]
       },
       {
         "name": "Brendan Gregg",
         "url": "https://www.brendangregg.com/blog/rss.xml",
         "enabled": true,
         "category": "systems",
-        "profile": "auto"
+        "profile": [
+          "tech-news",
+          "tech-blog"
+        ]
       },
       {
         "name": "Krebs on Security",
         "url": "https://krebsonsecurity.com/feed/",
         "enabled": true,
         "category": "security",
-        "profile": "auto"
+        "profile": [
+          "tech-news",
+          "tech-blog"
+        ]
       },
       {
         "name": "Schneier on Security",
         "url": "https://www.schneier.com/feed/atom/",
         "enabled": true,
         "category": "security",
-        "profile": "auto"
+        "profile": [
+          "tech-news",
+          "tech-blog"
+        ]
       },
       {
         "name": "CSS-Tricks",
         "url": "https://css-tricks.com/feed/",
         "enabled": true,
         "category": "webdev",
-        "profile": "auto"
+        "profile": [
+          "tech-news",
+          "tech-blog"
+        ]
       },
       {
         "name": "Hackaday",
         "url": "https://hackaday.com/feed/",
         "enabled": true,
         "category": "embedded",
-        "profile": "auto"
+        "profile": [
+          "tech-news",
+          "tech-blog"
+        ]
       },
       {
         "name": "Nature",
         "url": "https://www.nature.com/nature.rss",
         "enabled": true,
         "category": "science",
-        "profile": "auto"
+        "profile": [
+          "tech-news",
+          "tech-blog"
+        ]
       },
       {
         "name": "Quanta Magazine",
         "url": "https://api.quantamagazine.org/feed/",
         "enabled": true,
         "category": "science",
-        "profile": "auto"
+        "profile": [
+          "tech-news",
+          "tech-blog"
+        ]
       },
       {
         "name": "Ars Technica AI",
         "url": "http://feeds.arstechnica.com/arstechnica/artificial-intelligence",
         "enabled": true,
         "category": "ai_ml",
-        "profile": "auto"
+        "profile": [
+          "tech-news",
+          "tech-blog"
+        ]
       },
       {
         "name": "Stanford AI Lab (SAIL) Blog",
         "url": "https://ai.stanford.edu/blog/feed.xml",
         "enabled": true,
         "category": "ai_ml",
-        "profile": "auto"
+        "profile": [
+          "tech-news",
+          "tech-blog"
+        ]
       },
       {
         "name": "AI Weekly",
         "url": "https://aiweekly.co/issues.rss",
         "enabled": true,
         "category": "ai_ml",
-        "profile": "auto"
+        "profile": [
+          "tech-news",
+          "tech-blog"
+        ]
       },
       {
         "name": "AWS Machine Learning Blog",
         "url": "https://aws.amazon.com/blogs/machine-learning/feed/",
         "enabled": true,
         "category": "industry",
-        "profile": "auto"
+        "profile": [
+          "tech-news",
+          "tech-blog"
+        ]
       },
       {
         "name": "BAIR Blog",
         "url": "https://bair.berkeley.edu/blog/feed.xml",
         "enabled": true,
         "category": "ai_ml",
-        "profile": "auto"
+        "profile": [
+          "tech-news",
+          "tech-blog"
+        ]
       },
       {
         "name": "Google Blog",
         "url": "https://blog.google/feed/",
         "enabled": true,
         "category": "industry",
-        "profile": "auto"
+        "profile": [
+          "tech-news",
+          "tech-blog"
+        ]
       },
       {
         "name": "Google Research Blog",
         "url": "https://blog.research.google/atom.xml",
         "enabled": true,
         "category": "emerging_tech",
-        "profile": "auto"
+        "profile": [
+          "tech-news",
+          "tech-blog"
+        ]
       },
       {
         "name": "Microsoft AI Blog",
         "url": "https://blogs.microsoft.com/ai/feed/",
         "enabled": true,
         "category": "industry",
-        "profile": "auto"
+        "profile": [
+          "tech-news",
+          "tech-blog"
+        ]
       },
       {
         "name": "AINews (Buttondown)",
         "url": "https://buttondown.com/ainews/rss",
         "enabled": true,
         "category": "general",
-        "profile": "auto"
+        "profile": [
+          "tech-news",
+          "tech-blog"
+        ]
       },
       {
         "name": "NVIDIA Developer Blog",
         "url": "https://developer.nvidia.com/blog/feed",
         "enabled": true,
         "category": "industry",
-        "profile": "auto"
+        "profile": [
+          "tech-news",
+          "tech-blog"
+        ]
       },
       {
         "name": "GitHub Changelog",
         "url": "https://github.blog/changelog/feed/",
         "enabled": true,
         "category": "dev_ecosystem",
-        "profile": "auto"
+        "profile": [
+          "tech-news",
+          "tech-blog"
+        ]
       },
       {
         "name": "Hugging Face Blog",
         "url": "https://huggingface.co/blog/feed.xml",
         "enabled": true,
         "category": "industry",
-        "profile": "auto"
+        "profile": [
+          "tech-news",
+          "tech-blog"
+        ]
       },
       {
         "name": "Chip Huyen",
         "url": "https://huyenchip.com/feed.xml",
         "enabled": true,
         "category": "ai_ml",
-        "profile": "auto"
+        "profile": [
+          "tech-news",
+          "tech-blog"
+        ]
       },
       {
         "name": "Jay Alammar",
         "url": "https://jalammar.github.io/feed.xml",
         "enabled": true,
         "category": "ai_ml",
-        "profile": "auto"
+        "profile": [
+          "tech-news",
+          "tech-blog"
+        ]
       },
       {
         "name": "Last Week in AI",
         "url": "https://lastweekin.ai/feed",
         "enabled": true,
         "category": "general",
-        "profile": "auto"
+        "profile": [
+          "tech-news",
+          "tech-blog"
+        ]
       },
       {
         "name": "Lilian Weng",
         "url": "https://lilianweng.github.io/index.xml",
         "enabled": true,
         "category": "general",
-        "profile": "auto"
+        "profile": [
+          "tech-news",
+          "tech-blog"
+        ]
       },
       {
         "name": "Lobsters",
         "url": "https://lobste.rs/rss",
         "enabled": true,
         "category": "general",
-        "profile": "auto"
+        "profile": [
+          "tech-news",
+          "tech-blog"
+        ]
       },
       {
         "name": "Machine Learning Mastery",
         "url": "https://machinelearningmastery.com/feed/",
         "enabled": true,
         "category": "ai_ml",
-        "profile": "auto"
+        "profile": [
+          "tech-news",
+          "tech-blog"
+        ]
       },
       {
         "name": "Ahead of AI (Sebastian Raschka)",
         "url": "https://magazine.sebastianraschka.com/feed",
         "enabled": true,
         "category": "ai_ml",
-        "profile": "auto"
+        "profile": [
+          "tech-news",
+          "tech-blog"
+        ]
       },
       {
         "name": "MIT News - AI",
         "url": "https://news.mit.edu/topic/mitartificial-intelligence2-rss.xml",
         "enabled": true,
         "category": "emerging_tech",
-        "profile": "auto"
+        "profile": [
+          "tech-news",
+          "tech-blog"
+        ]
       },
       {
         "name": "OpenAI Blog",
         "url": "https://openai.com/blog/rss.xml",
         "enabled": true,
         "category": "ai_ml",
-        "profile": "auto"
+        "profile": [
+          "tech-news",
+          "tech-blog"
+        ]
       },
       {
         "name": "OpenAI News",
         "url": "https://openai.com/news/rss.xml",
         "enabled": true,
         "category": "industry",
-        "profile": "auto"
+        "profile": [
+          "tech-news",
+          "tech-blog"
+        ]
       },
       {
         "name": "Sebastian Raschka",
         "url": "https://sebastianraschka.com/rss_feed.xml",
         "enabled": true,
         "category": "ai_ml",
-        "profile": "auto"
+        "profile": [
+          "tech-news",
+          "tech-blog"
+        ]
       },
       {
         "name": "The Gradient",
         "url": "https://thegradient.pub/rss/",
         "enabled": true,
         "category": "ai_ml",
-        "profile": "auto"
+        "profile": [
+          "tech-news",
+          "tech-blog"
+        ]
       },
       {
         "name": "V2EX",
         "url": "https://v2ex.com/index.xml",
         "enabled": true,
         "category": "emerging_tech",
-        "profile": "auto"
+        "profile": [
+          "tech-news",
+          "tech-blog"
+        ]
       },
       {
         "name": "Anthropic Research",
         "url": "https://www.anthropic.com/research/rss",
         "enabled": true,
         "category": "ai_ml",
-        "profile": "auto"
+        "profile": [
+          "tech-news",
+          "tech-blog"
+        ]
       },
       {
         "name": "The Batch",
         "url": "https://www.deeplearning.ai/the-batch/feed/",
         "enabled": true,
         "category": "ai_ml",
-        "profile": "auto"
+        "profile": [
+          "tech-news",
+          "tech-blog"
+        ]
       },
       {
         "name": "InfoQ 中文站",
         "url": "https://www.infoq.cn/feed",
         "enabled": true,
         "category": "dev_ecosystem",
-        "profile": "auto"
+        "profile": [
+          "tech-news",
+          "tech-blog"
+        ]
       },
       {
         "name": "Interconnects",
         "url": "https://www.interconnects.ai/feed",
         "enabled": true,
         "category": "ai_ml",
-        "profile": "auto"
+        "profile": [
+          "tech-news",
+          "tech-blog"
+        ]
       },
       {
         "name": "IT HOME",
         "url": "https://www.ithome.com/rss/",
         "enabled": true,
         "category": "webdev",
-        "profile": "auto"
+        "profile": [
+          "tech-news",
+          "tech-blog"
+        ]
       },
       {
         "name": "Latent Space",
         "url": "https://www.latent.space/feed",
         "enabled": true,
         "category": "ai_ml",
-        "profile": "auto"
+        "profile": [
+          "tech-news",
+          "tech-blog"
+        ]
       },
       {
         "name": "Microsoft Research",
         "url": "https://www.microsoft.com/en-us/research/feed/",
         "enabled": true,
         "category": "emerging_tech",
-        "profile": "auto"
+        "profile": [
+          "tech-news",
+          "tech-blog"
+        ]
       },
       {
         "name": "Product Hunt",
         "url": "https://www.producthunt.com/feed",
         "enabled": true,
         "category": "industry",
-        "profile": "auto"
+        "profile": [
+          "tech-news",
+          "tech-blog"
+        ]
       },
       {
         "name": "ruanyifeng",
         "url": "https://www.ruanyifeng.com/blog/atom.xml",
         "enabled": true,
         "category": "emerging_tech",
-        "profile": "auto"
-      },
-      {
-        "name": "BBC Learning English",
-        "url": "http://www.bbc.co.uk/learningenglish/english/features/6-minute-english/rss",
-        "enabled": true,
-        "category": "general",
-        "profile": "auto"
-      },
-      {
-        "name": "The Economist",
-        "url": "https://www.economist.com/latest/rss.xml",
-        "enabled": true,
-        "category": "general",
-        "profile": "auto"
+        "profile": [
+          "tech-news",
+          "tech-blog"
+        ]
       },
       {
         "name": "navanem.com",
         "url": "https://www.navanem.com/feeds/news.xml",
         "enabled": true,
         "category": "security",
-        "profile": "auto"
+        "profile": [
+          "tech-news",
+          "tech-blog"
+        ]
       },
       {
         "name": "情報の灯台 / Joho no Todai",
         "url": "https://joho-todai.com/pinterest-rss/",
         "enabled": true,
         "category": "industry",
-        "profile": "auto"
+        "profile": [
+          "tech-news",
+          "tech-blog"
+        ]
       },
       {
         "name": "sorabin",
         "url": "https://sorabin.com/feed/",
         "enabled": true,
         "category": "general",
-        "profile": "auto"
+        "profile": [
+          "tech-news",
+          "tech-blog"
+        ]
       }
     ],
     "reddit": {
@@ -560,7 +698,10 @@
           "time_filter": "day",
           "fetch_limit": 10,
           "min_score": 0,
-          "profile": "auto",
+          "profile": [
+            "tech-news",
+            "tech-blog"
+          ],
           "category": "general"
         },
         {
@@ -570,7 +711,10 @@
           "time_filter": "day",
           "fetch_limit": 10,
           "min_score": 0,
-          "profile": "auto",
+          "profile": [
+            "tech-news",
+            "tech-blog"
+          ],
           "category": "systems"
         },
         {
@@ -580,7 +724,10 @@
           "time_filter": "day",
           "fetch_limit": 10,
           "min_score": 0,
-          "profile": "auto",
+          "profile": [
+            "tech-news",
+            "tech-blog"
+          ],
           "category": "security"
         },
         {
@@ -590,7 +737,10 @@
           "time_filter": "day",
           "fetch_limit": 10,
           "min_score": 0,
-          "profile": "auto",
+          "profile": [
+            "tech-news",
+            "tech-blog"
+          ],
           "category": "webdev"
         },
         {
@@ -600,7 +750,10 @@
           "time_filter": "day",
           "fetch_limit": 10,
           "min_score": 0,
-          "profile": "auto",
+          "profile": [
+            "tech-news",
+            "tech-blog"
+          ],
           "category": "webdev"
         },
         {
@@ -610,7 +763,10 @@
           "time_filter": "day",
           "fetch_limit": 10,
           "min_score": 0,
-          "profile": "auto",
+          "profile": [
+            "tech-news",
+            "tech-blog"
+          ],
           "category": "pl"
         },
         {
@@ -620,7 +776,10 @@
           "time_filter": "day",
           "fetch_limit": 10,
           "min_score": 0,
-          "profile": "auto",
+          "profile": [
+            "tech-news",
+            "tech-blog"
+          ],
           "category": "pl"
         },
         {
@@ -630,7 +789,10 @@
           "time_filter": "day",
           "fetch_limit": 10,
           "min_score": 0,
-          "profile": "auto",
+          "profile": [
+            "tech-news",
+            "tech-blog"
+          ],
           "category": "embedded"
         },
         {
@@ -640,7 +802,10 @@
           "time_filter": "day",
           "fetch_limit": 10,
           "min_score": 0,
-          "profile": "auto",
+          "profile": [
+            "tech-news",
+            "tech-blog"
+          ],
           "category": "embedded"
         },
         {
@@ -650,7 +815,10 @@
           "time_filter": "day",
           "fetch_limit": 10,
           "min_score": 0,
-          "profile": "auto",
+          "profile": [
+            "tech-news",
+            "tech-blog"
+          ],
           "category": "dev_ecosystem"
         },
         {
@@ -660,7 +828,10 @@
           "time_filter": "day",
           "fetch_limit": 10,
           "min_score": 0,
-          "profile": "auto",
+          "profile": [
+            "tech-news",
+            "tech-blog"
+          ],
           "category": "science"
         },
         {
@@ -670,7 +841,10 @@
           "time_filter": "day",
           "fetch_limit": 10,
           "min_score": 0,
-          "profile": "auto",
+          "profile": [
+            "tech-news",
+            "tech-blog"
+          ],
           "category": "ai_ml"
         },
         {
@@ -680,7 +854,10 @@
           "time_filter": "day",
           "fetch_limit": 10,
           "min_score": 0,
-          "profile": "auto",
+          "profile": [
+            "tech-news",
+            "tech-blog"
+          ],
           "category": "general"
         },
         {
@@ -690,7 +867,10 @@
           "time_filter": "day",
           "fetch_limit": 10,
           "min_score": 0,
-          "profile": "auto",
+          "profile": [
+            "tech-news",
+            "tech-blog"
+          ],
           "category": "industry"
         },
         {
@@ -700,7 +880,10 @@
           "time_filter": "day",
           "fetch_limit": 10,
           "min_score": 0,
-          "profile": "auto",
+          "profile": [
+            "tech-news",
+            "tech-blog"
+          ],
           "category": "general"
         },
         {
@@ -710,7 +893,10 @@
           "time_filter": "day",
           "fetch_limit": 10,
           "min_score": 0,
-          "profile": "auto",
+          "profile": [
+            "tech-news",
+            "tech-blog"
+          ],
           "category": "dev_ecosystem"
         },
         {
@@ -720,7 +906,10 @@
           "time_filter": "day",
           "fetch_limit": 10,
           "min_score": 0,
-          "profile": "auto",
+          "profile": [
+            "tech-news",
+            "tech-blog"
+          ],
           "category": "emerging_tech"
         },
         {
@@ -730,7 +919,10 @@
           "time_filter": "day",
           "fetch_limit": 10,
           "min_score": 0,
-          "profile": "auto",
+          "profile": [
+            "tech-news",
+            "tech-blog"
+          ],
           "category": "ai_ml"
         },
         {
@@ -740,7 +932,10 @@
           "time_filter": "day",
           "fetch_limit": 10,
           "min_score": 0,
-          "profile": "auto",
+          "profile": [
+            "tech-news",
+            "tech-blog"
+          ],
           "category": "general"
         },
         {
@@ -750,7 +945,10 @@
           "time_filter": "day",
           "fetch_limit": 10,
           "min_score": 0,
-          "profile": "auto",
+          "profile": [
+            "tech-news",
+            "tech-blog"
+          ],
           "category": "general"
         }
       ],
@@ -765,14 +963,16 @@
           "enabled": true,
           "fetch_limit": 20,
           "profile": [
-            "tech-news",
-            "finance-news"
+            "tech-news"
           ]
         },
         {
           "channel": "News",
           "enabled": true,
-          "profile": "auto"
+          "profile": [
+            "tech-news",
+            "tech-blog"
+          ]
         }
       ]
     }
@@ -784,8 +984,7 @@
     "max_items": null,
     "profile_order": [
       "tech-news",
-      "tech-blog",
-      "finance-news"
+      "tech-blog"
     ],
     "category_groups": {},
     "default_group": "other",
