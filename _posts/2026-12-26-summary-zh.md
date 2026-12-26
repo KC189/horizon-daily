@@ -6,932 +6,729 @@ lang: zh
 ---
 
 {% raw %}
-> 从 206 条内容中筛选出 55 条重要资讯。
+> 从 206 条内容中筛选出 44 条重要资讯。
 
 ---
 
 **科技新闻**
-1. [黑客借 AI 入侵 50 余家支付机构结算账户](#item-tech-news-1) ⭐️ 8.0/10
-2. [阿里巴巴开源混合架构代码审查工具 open-code-review](#item-tech-news-2) ⭐️ 7.0/10
-3. [google-gemini/demolab 登上 GitHub 每日趋势榜](#item-tech-news-3) ⭐️ 7.0/10
-4. [Future AGI 开源 LLM 与智能体平台登上 GitHub 趋势榜](#item-tech-news-4) ⭐️ 7.0/10
-5. [Google 披露 Debian anacron 后门，影响 2.3-46 至 2.3-53](#item-tech-news-5) ⭐️ 7.0/10
-6. [上海电信 IPv6 疑似按 SNI 间歇性丢包](#item-tech-news-6) ⭐️ 7.0/10
-7. [Freenet 1.0 正式发布：承诺应用向后兼容](#item-tech-news-7) ⭐️ 7.0/10
-8. [ElNino 越狱工具新增支持 PS5 14.42 固件](#item-tech-news-8) ⭐️ 7.0/10
-9. [朝鲜黑客借美国 AI 窃取逾 1,400 人文件](#item-tech-news-9) ⭐️ 7.0/10
-10. [蚂蚁百灵开源 Ling-3.3-flash，支持 1M 上下文](#item-tech-news-10) ⭐️ 7.0/10
-11. [Rust 项目 agent-wechat 声称从零复刻微信原生协议](#item-tech-news-11) ⭐️ 7.0/10
+1. [Debian anacron 后门影响 2.3-46 至 2.3-53](#item-tech-news-1) ⭐️ 8.0/10
+2. [黑客借 AI 入侵支付机构结算账户](#item-tech-news-2) ⭐️ 8.0/10
+3. [reverse-api-engineer 登上 GitHub 每日趋势榜](#item-tech-news-3) ⭐️ 7.0/10
+4. [Freenet 1.0 发布：重构网络承诺应用接口向后兼容](#item-tech-news-4) ⭐️ 7.0/10
+5. [智遨通“天胜一号”3D 近存 GPGPU 点亮，四层 DRAM 叠两层逻辑](#item-tech-news-5) ⭐️ 7.0/10
 
 **科技博客**
-1. [内网接入 Claude Code 的网关与工作流](#item-tech-blog-1) ⭐️ 7.0/10
-2. [夜间哺乳动物垂直瞳孔的作用新解](#item-tech-blog-2) ⭐️ 4.0/10
-3. [Mac 充当 Apple TV 实时字幕服务器](#item-tech-blog-3) ⭐️ 4.0/10
+1. [内网 Claude Code：自研网关接 DeepSeek](#item-tech-blog-1) ⭐️ 7.0/10
+2. [探究夜行哺乳动物竖瞳的用途](#item-tech-blog-2) ⭐️ 5.0/10
+3. [用常开 Mac 充当 Apple TV 实时翻译字幕服务器](#item-tech-blog-3) ⭐️ 4.0/10
 
 **财经新闻**
-1. [高盛预计 AI 需求推动存储芯片价格今年涨约 300%](#item-finance-news-1) ⭐️ 8.0/10
+1. [高盛估算全球存储芯片价格今年涨约 300%，预计 2028 年迎来拐点](#item-finance-news-1) ⭐️ 7.0/10
 
 **AI 创作者雷达**
-1. [报道称 MIT 学者核验 Alpöge 与 Claude 的 Lean 证明库，另有 60 条通过机器检查](#item-ai-creator-1) ⭐️ 7.0/10
-2. [通用与谷歌云合作新一代 OnStar Gemini 助手，2027 款凯迪拉克 LYRIQ 首发](#item-ai-creator-2) ⭐️ 7.0/10
-3. [声湃、inclusionAI 与原点星辉相继限制 Claude 相关访问或使用](#item-ai-creator-3) ⭐️ 7.0/10
-4. [跨端 AI 漫画翻译工具 Mango 上线](#item-ai-creator-4) ⭐️ 6.0/10
-5. [独立开发者上线 BenchHub，聚合公开评测报告并保留分数出处](#item-ai-creator-5) ⭐️ 6.0/10
-6. [卡普空社长：角色设计与操作手感等创意环节应由人类完成](#item-ai-creator-6) ⭐️ 6.0/10
-7. [韩国总统李在明力推全民 AI 服务 ModuAI，强调 AI 自主性](#item-ai-creator-7) ⭐️ 6.0/10
-8. [贝恩调查：美英 25% 的 PC 与主机玩家拒绝接触 AI 生成游戏](#item-ai-creator-8) ⭐️ 6.0/10
-9. [国家数据局：截至 11 月底我国日均词元调用量超过 1200 万亿](#item-ai-creator-9) ⭐️ 6.0/10
-10. [英国气象局发布 FastNet v2.0，称预报误差较 10 公里业务模型降约 13%](#item-ai-creator-10) ⭐️ 6.0/10
-11. [国家数据局提出加快出台赋能人工智能的数据规则](#item-ai-creator-11) ⭐️ 6.0/10
-12. [厘清智能发布 Litchi World 白皮书，LitchiCore 尚未开源](#item-ai-creator-12) ⭐️ 5.0/10
-13. [OpenAI 招聘 AI 转型学院全球负责人](#item-ai-creator-13) ⭐️ 5.0/10
-14. [openJiuwen AgentOS 上线轨迹诊断，可回查执行轨迹定位根因](#item-ai-creator-14) ⭐️ 5.0/10
-15. [个人开发者上线免费在线国际象棋分析工具 ChessSolver，并开源远程 MCP Server](#item-ai-creator-15) ⭐️ 5.0/10
-16. [开源 macOS 工具 Clerk：本地转写苹果语音备忘录并生成会议纪要](#item-ai-creator-16) ⭐️ 5.0/10
-17. [用户称用 ChatGPT 修复极米 H1S 投屏与卡顿，并公开两套修改后的投屏源码](#item-ai-creator-17) ⭐️ 5.0/10
-18. [智遨通宣布“天胜一号”3D 近存 GPGPU 芯片点亮](#item-ai-creator-18) ⭐️ 5.0/10
-19. [Open WebUI Pure：删减功能的精简分支，镜像约 300MB](#item-ai-creator-19) ⭐️ 4.0/10
-20. [V2EX 用户分享让 ChatGPT 回顾一年对话写年终信的提示词](#item-ai-creator-20) ⭐️ 4.0/10
-21. [AgentScopeMap：开源 AI 地图智能体工作台](#item-ai-creator-21) ⭐️ 4.0/10
-22. [蚂蚁百灵开源 Ling-3.3-flash，宣称 Token 时延降低 50%](#item-ai-creator-22) ⭐️ 4.0/10
-23. [第三方估算 Grok 单次训练硬件成本约 2.44 亿美元，马斯克仅回复“Bullseye”](#item-ai-creator-23) ⭐️ 4.0/10
-24. [Dataify 推出面向 AI Agent 的 Web API：搜索、正文提取与站点发现](#item-ai-creator-24) ⭐️ 3.0/10
-25. [课程页面“Compilers for Machine Learning”仅列出讲师 George Hotz](#item-ai-creator-25) ⭐️ 3.0/10
-26. [水果配色小游戏征集“三次盲猜”提示设计反馈](#item-ai-creator-26) ⭐️ 3.0/10
-27. [V2EX 分享《毛选》知识库 Brain，供接入 Agent](#item-ai-creator-27) ⭐️ 3.0/10
-28. [V2EX 用户分享自制的 Vibe Coding 16 型人格测试：20 题、免费、免登录](#item-ai-creator-28) ⭐️ 3.0/10
-29. [非科班程序员自述学 AI 编程半年投入 2 万元、赚约 500 元](#item-ai-creator-29) ⭐️ 3.0/10
-30. [Highsfield：面向海外市场的 AI 视频生成平台推广帖](#item-ai-creator-30) ⭐️ 3.0/10
-31. [开发者在 V2EX 分享播客转录网站 transcribepod.app，未给出模型或效果信息](#item-ai-creator-31) ⭐️ 3.0/10
-32. [InfoQ 文章标题追问元宝搜索的基础设施水平，正文暂不可得](#item-ai-creator-32) ⭐️ 3.0/10
-33. [Google Stitch Skills 上架 Product Hunt，仅有一句宣传语](#item-ai-creator-33) ⭐️ 3.0/10
-34. [8GB 显存笔记本运行「Qwen4」的实测：仅有一句翻译示例](#item-ai-creator-34) ⭐️ 3.0/10
-35. [报道称科研智能体 48 小时 7 项突破，关键成绩尚无法核实](#item-ai-creator-35) ⭐️ 2.0/10
-36. [量子位发布 AI 产业、AI 财经、AI 产品三方向编辑招聘启事](#item-ai-creator-36) ⭐️ 2.0/10
-37. [V2EX 用户分享用 Gemini 做的 Telegram 斗地主机器人](#item-ai-creator-37) ⭐️ 2.0/10
-38. [V2EX 推广帖称提供 0.006/张 的 gpt-image 生图服务](#item-ai-creator-38) ⭐️ 2.0/10
-39. [Videodance 作者在 V2EX 推广视频图片模型聚合工作台，并称近期上线 Unlimited 年付](#item-ai-creator-39) ⭐️ 2.0/10
-40. [V2EX 推广贴列多家云厂商与 AI 模型折扣，仅留私聊联系方式](#item-ai-creator-40) ⭐️ 1.0/10
+1. [MIT 数学家核验 AI 辅助 Lean 证明库，发现 62 条未列入公开清单的定理](#item-ai-creator-1) ⭐️ 7.0/10
+2. [谷歌云与通用汽车合作推出基于 Gemini 的新一代 OnStar 助手](#item-ai-creator-2) ⭐️ 7.0/10
+3. [多家中国团队限制 Claude 抓取或使用相关资源](#item-ai-creator-3) ⭐️ 7.0/10
+4. [22 万块 GB300 训练 20 天：Grok 单次训练成本被估算为 2.44 亿美元](#item-ai-creator-4) ⭐️ 7.0/10
+5. [英国气象局 FastNet v2.0 评估：预报误差较 10 公里业务模型降低约 13%](#item-ai-creator-5) ⭐️ 7.0/10
+6. [开源 Baitbox：用假凭据测试 MCP Server，静态扫描 Agent Skill](#item-ai-creator-6) ⭐️ 6.0/10
+7. [国家数据局：我国日均词元调用量超 1200 万亿](#item-ai-creator-7) ⭐️ 6.0/10
+8. [国家数据局：支持合法获取的数据用于 AI 训练和推理](#item-ai-creator-8) ⭐️ 6.0/10
+9. [OpenAI 为 AI 转型学院招聘全球负责人](#item-ai-creator-9) ⭐️ 5.0/10
+10. [openJiuwen AgentOS 上线轨迹诊断，尝试为长任务复盘提供归因](#item-ai-creator-10) ⭐️ 5.0/10
+11. [Agent Doctor：离线检查 Codex、Claude Code 与 Cursor 的 MCP 和技能配置](#item-ai-creator-11) ⭐️ 5.0/10
+12. [开发者在 V2EX 自荐 Open WebUI Pure：镜像约 300MB 的精简分支](#item-ai-creator-12) ⭐️ 5.0/10
+13. [开源 macOS 工具 Clerk：将 iPhone/Watch 语音备忘录同步到 Mac 后本地转写并生成会议纪要](#item-ai-creator-13) ⭐️ 5.0/10
+14. [独立开发者推出 BenchHub，聚合大模型评测并标注分数出处](#item-ai-creator-14) ⭐️ 5.0/10
+15. [用户称用 ChatGPT 修复极米 H1S 的投屏与卡顿问题](#item-ai-creator-15) ⭐️ 5.0/10
+16. [开源 AI 地图智能体工作台 AgentScopeMap：对话查地点、对比路线、改地图风格](#item-ai-creator-16) ⭐️ 5.0/10
+17. [蚂蚁百灵宣布开源 Ling-3.3-flash](#item-ai-creator-17) ⭐️ 5.0/10
+18. [韩国总统李在明力推全民 AI 服务 ModuAI](#item-ai-creator-18) ⭐️ 5.0/10
+19. [厘清智能发布 Litchi World 白皮书，计划开源 LitchiCore](#item-ai-creator-19) ⭐️ 4.0/10
+20. [V2EX 推广帖：一款在浏览器本地处理的老照片修复工具](#item-ai-creator-20) ⭐️ 4.0/10
+21. [个人分享：将《毛选》相关著作整理成可接入 Agent 的知识库](#item-ai-creator-21) ⭐️ 4.0/10
+22. [ChessSolver：浏览器端国际象棋分析站与免鉴权远程 MCP 服务](#item-ai-creator-22) ⭐️ 4.0/10
+23. [InfoQ 转述：GitHub 推出跨设备 AI 代理会话的代理主机协议（待核实）](#item-ai-creator-23) ⭐️ 4.0/10
+24. [博客介绍用本地 LLM 配合 LibreOffice 给书籍清单分类](#item-ai-creator-24) ⭐️ 4.0/10
+25. [Dataify 面向 Agent 推出 AI Web API，整合搜索、网页提取与站点发现](#item-ai-creator-25) ⭐️ 3.0/10
+26. [V2EX 招聘帖：AI 伴侣平台招募「作品美化 Agent 工程师」，18–35K 纯远程](#item-ai-creator-26) ⭐️ 3.0/10
+27. [开发者自荐海外 AI 视频平台 Highsfield，功能仍在优化](#item-ai-creator-27) ⭐️ 3.0/10
+28. [V2EX 用户分享播客转录工具 transcribepod.app](#item-ai-creator-28) ⭐️ 3.0/10
+29. [Product Hunt 上架「Google Stitch Skills」条目，尚无可核实细节](#item-ai-creator-29) ⭐️ 3.0/10
+30. [FrontierAI4S 首轮实验：科研智能体 48 小时自主改进 20 项任务](#item-ai-creator-30) ⭐️ 2.0/10
+31. [量子位招聘编辑、主笔、主编（含实习），覆盖 AI 产业、财经、产品三方向](#item-ai-creator-31) ⭐️ 2.0/10
+32. [课程页面 10-411：机器学习编译器，讲师 George Hotz](#item-ai-creator-32) ⭐️ 2.0/10
+33. [Videodance 推广帖称聚合多款 AI 视频模型并推出 Unlimited 年付](#item-ai-creator-33) ⭐️ 2.0/10
+34. [V2EX 推广帖售卖 Codex/ChatGPT“防降智”本地客户端，月费 50 元](#item-ai-creator-34) ⭐️ 1.0/10
+35. [V2EX 推广帖叫卖 0.006 元/张的 gpt-image 生图额度](#item-ai-creator-35) ⭐️ 1.0/10
 
 ---
 
 ## 科技新闻
 
 <a id="item-tech-news-1"></a>
-### [黑客借 AI 入侵 50 余家支付机构结算账户](https://finance.caixin.com/2026-12-26/102519369.html) ⭐️ 8.0/10
+### [Debian anacron 后门影响 2.3-46 至 2.3-53](https://www.v2ex.com/t/1267883#reply2) ⭐️ 8.0/10
 
-据财新 12 月 26 日报道，多名支付行业人士称，50 多家第三方支付机构的银企直连业务端口结算账户遭黑客借助 AI 工具入侵，个别企业账户被盗划数百万元，最近一波攻击发生在 12 月 24 日夜间。攻击者先利用漏洞进入企业侧 ERP、OA 系统，修改系统代码后向银行下发划款指令；两名人士证实，一家受损企业的银企直连接口由上海某第三方支付机构的代理商（第四方机构）提供。财新称，这是 2026 年 9 月末以来黑客借 AI 密集攻击全球金融系统潮中的首个中国内地案例，但报道未披露所用 AI 工具的具体名称或技术细节。
-
-telegram · zaihuapd · 12月26日 15:08
-
-**「背景」** 银企直连是银行面向企业提供的资金结算通道，企业通过 ERP、OA 等内部系统集中发起付款和划款指令；据财新援引支付行业人士，这类银企业务的网银接口多数使用金蝶、用友等 ERP 系统。这意味着安全边界不只在实际开户银行，还在企业侧系统和为其提供接口的支付或代理机构。
-
-**「影响」** 对使用银企直连接口的企业而言，攻击者无需直接侵入银行，只要企业侧 ERP 或 OA 被攻破并篡改系统代码，就可能向银行发出划款指令，因此应优先排查相关系统漏洞、接口权限和划款指令校验机制。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://finance.caixin.com/2026-12-26/102519369.html">黑客借助AI攻击多家 银 企 直 联 支 付 账 户 有 企 业被盗 划 数百万元</a></li>
-<li><a href="https://www.odaily.news/zh-CN/newsflash/551311">财新： 50 余家第三方支付机构银企直连接口遭攻击，企业账户出现数百...</a></li>
-
-</ul>
-</details>
-
-**标签**: `#cybersecurity`, `#AI security`, `#payments`, `#financial systems`, `#cyberattack`
-
----
-
-<a id="item-tech-news-2"></a>
-### [阿里巴巴开源混合架构代码审查工具 open-code-review](https://github.com/alibaba/open-code-review) ⭐️ 7.0/10
-
-阿里巴巴的 open-code-review 项目登上 GitHub 每日趋势榜，这是一个用 Go 编写的代码审查工具，面向需要自动化行级审查意见的开发团队。项目说明称其采用“确定性流水线 + LLM Agent”的混合架构，内置覆盖 NPE、线程安全、XSS 和 SQL 注入的多语言规则，兼容 OpenAI 与 Anthropic 接口，并自称已在阿里巴巴的规模下经过实战检验。该条目只提供这些项目自述、编程语言和星标数据（总计 61,784，当日新增 437），未见版本号、许可证或可复现的基准测试结果。
-
-github · alibaba · 12月26日 19:14
-
-**「背景」** 在代码审查中，确定性流水线适合按固定规则重复检查 NPE、线程安全、XSS、SQL 注入等已知缺陷，LLM Agent 则用于生成需要上下文理解的审查意见。open-code-review 把这两类检查串在同一流程中，并声称输出精确到行级的评论；这是其“混合架构”定位的基础。
-
-**「影响」** 对考虑采用的团队，open-code-review 可在兼容 OpenAI 或 Anthropic 接口的模型上叠加内置规则检查并输出行级评论；一篇第三方文章称，其在 AACR-Bench 上使用同一底层模型时取得 33.90% 精确率（Claude Code 为 7.23%），token 成本约为后者的九分之一，但这些数字尚需独立复现。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://github.com/alibaba/open-code-review">GitHub - alibaba / open - code - review : Secure, fast, efficient...</a></li>
-<li><a href="https://flowtivity.ai/blog/alibaba-open-code-review/">Alibaba Open Code Review: The Open Source AI Reviewer That ...</a></li>
-
-</ul>
-</details>
-
-**标签**: `#code review`, `#LLM agents`, `#static analysis`, `#open source`, `#developer tools`
-
----
-
-<a id="item-tech-news-3"></a>
-### [google-gemini/demolab 登上 GitHub 每日趋势榜](https://github.com/google-gemini/demolab) ⭐️ 7.0/10
-
-Google Gemini 团队的 google-gemini/demolab 仓库登上 GitHub 每日趋势榜；该仓库汇集用于构建和复现 Gemini 模型演示的技能、提示词和脚本，主要语言为 JavaScript。列表显示其累计获得 10,687 颗星，单日新增 736 颗星，但当前条目未给出安装方式、兼容的 Gemini 版本或已复现演示的运行结果。
-
-github · google-gemini · 12月26日 19:14
-
-**「背景」** 仓库页面显示，demolab 收录由 Gemini 团队构建并测试的技能，用于设计应用、Web 界面和交互式演示；仓库初始化时还加入了 Google 开源合规文件。该条目本身只提供仓库概述和趋势数据，因此上述技能的具体内容与使用条件仍需以仓库文档为准。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://github.com/google-gemini/demolab">GitHub - google - gemini / demolab : Skills, prompts, and scripts used to...</a></li>
-
-</ul>
-</details>
-
-**标签**: `#Gemini`, `#AI demos`, `#prompts`, `#JavaScript`, `#open source`
-
----
-
-<a id="item-tech-news-4"></a>
-### [Future AGI 开源 LLM 与智能体平台登上 GitHub 趋势榜](https://github.com/future-agi/future-agi) ⭐️ 7.0/10
-
-Future AGI 是一个以 Python 编写的 Apache 2.0 开源平台，面向 LLM 和 AI 智能体应用的评估、观测与改进，并支持自托管。其功能覆盖追踪（tracing）、评估（evals）、模拟（simulations）、数据集（datasets）、网关（gateway）和护栏（guardrails），已进入 GitHub 每日趋势仓库列表。该条目发布时显示项目共有 6,374 个星标，其中 698 个来自当天；条目本身未给出新版本、性能数据或生产就绪证据。
-
-github · future-agi · 12月26日 19:14
-
-**「背景」** 该项目将自身定位为让团队自行运行追踪、评估和护栏的开源基础设施，既可配合其开源框架 Omega 使用，也可接入现有系统。其公开仓库强调把智能体的追踪、评估和模拟结果转化为对智能体的改进。
-
-**「影响」** 对需要掌控追踪和评估数据的团队而言，Apache 2.0 许可与 Python 技术栈允许其在自有环境中部署并改造平台。不过，当前条目只提供仓库热度和功能概览，未说明依赖版本、部署资源、性能或生产稳定性，采用前需核查文档和实际支持情况。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://github.com/future-agi/future-agi">GitHub - future - agi / future - agi : Open - source , end-to-end platform for...</a></li>
-<li><a href="https://futureagi.com/">Future AGI | Infrastructure to own your intelligence.</a></li>
-
-</ul>
-</details>
-
-**标签**: `#LLM evaluation`, `#observability`, `#AI agents`, `#LLMOps`, `#open source`
-
----
-
-<a id="item-tech-news-5"></a>
-### [Google 披露 Debian anacron 后门，影响 2.3-46 至 2.3-53](https://www.v2ex.com/t/1267883#reply2) ⭐️ 7.0/10
-
-一则 V2EX 帖子称，Google 研究人员披露了 Debian anacron 后门的更多细节，受影响版本为 2.3-46 至 2.3-53。该后门被描述为可用于本地用户提权至 root，触发条件是提供一份 SHA-256 为 d7f2db3b224f3a5fe4365534d3c64bbf893f5329beabd698d3c65fb93964d01d 的原始数据。帖子还称相关 bug report 与 pull request 由同一人提交，并将其与先前的 xz-utils 后门相比。该帖未给出官方公告、CVE 编号或修复版本，相关说法仍需以官方信息为准。
+V2EX 帖子称，Google 研究人员披露了 Debian anacron 后门的更多细节：受影响版本为 2.3-46 至 2.3-53，本地用户可将权限提升至 root；触发条件是原始数据的 SHA-256 为 d7f2db3b224f3a5fe4365534d3c64bbf893f5329beabd698d3c65fb93964d01d。帖文还称相关 bug report 与 pull request 由同一人提交，但未附原始披露链接，具体技术细节仍需以 Google 公开材料为准。
 
 rss · V2EX · 12月26日 18:43
 
-**「背景」** 据外部报道，这一后门在 Debian 的 anacron 包中潜伏了约一年，影响范围还涉及 Ubuntu 与 Kali Linux 的相关软件包。
+**「背景」** Anacron 是 Linux 上补跑关机期间错过任务的定时任务工具。据 BleepingComputer 和 The Hacker News 报道，该恶意修改于 2025 年 12 月引入，并随 anacron 2.3-46 至 2.3-53 分发；Google 安全研究员 Charlie Schaezlein 在 oss-security 邮件列表披露了这一发现。
 
-**「影响」** 对于仍运行 2.3-46 至 2.3-53 的环境，能够提供该特定 SHA-256 输入的本机攻击者可借此后门提升为 root，管理员应先核对 anacron 版本并留意官方修复指引。
+**「影响」** Tenable 发布的 CVE-2026-159651 说明指出，受影响版本也进入了 Debian testing 和 Kali Linux，而 Debian 12、Debian 13、Ubuntu 24.04 LTS 和 26.04 LTS 不受影响。对运行受影响版本的系统，具备本地访问权限的攻击者可借该后门提升至 root，管理员应核查 anacron 版本并跟进对应发行版的修复。
 
 <details><summary>参考链接</summary>
 <ul>
 <li><a href="https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/">Google finds year-old Anacron backdoor affecting Debian , Ubuntu...</a></li>
-<li><a href="https://grom.press/en/read/google-discovers-year-long-anacron-backdoor-in-debian-ubuntu-and-kali-linux-packages-08b6c4ae5a47/">Google Discovers Year-Long Anacron Backdoor in Debian , Ubuntu...</a></li>
+<li><a href="https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html">Google Uncovers Linux Backdoor Hidden in Anacron Package ...</a></li>
+<li><a href="https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html">Google Uncovers Linux Backdoor Hidden in Anacron Package...</a></li>
+<li><a href="https://www.tenable.com/blog/cve-2026-159651-frequently-asked-questions-about-the-anacron-supply-chain-backdoor">CVE-2026-159651: anacron backdoor FAQ ( Debian , Kali...) | Tenable</a></li>
 
 </ul>
 </details>
 
-**标签**: `#Debian`, `#supply-chain security`, `#backdoor`, `#privilege escalation`, `#open source security`
+**标签**: `#security`, `#supply-chain`, `#debian`, `#backdoor`, `#linux`
 
 ---
 
-<a id="item-tech-news-6"></a>
-### [上海电信 IPv6 疑似按 SNI 间歇性丢包](https://www.v2ex.com/t/1267837#reply7) ⭐️ 7.0/10
+<a id="item-tech-news-2"></a>
+### [黑客借 AI 入侵支付机构结算账户](https://finance.caixin.com/2026-12-26/102519369.html) ⭐️ 8.0/10
 
-一名上海电信宽带用户在 V2EX 发帖称，家里部分网站和 App 长期间歇性卡顿，在更换路由器、光猫并排查 DNS 和 MSS 钳制后仍未解决。他通过在光猫 LAN 侧 br0 和拨号口 ppp0 双口抓包（并关闭硬件转发与软件快捷转发），发现送往 443 端口的约 2KB TLS ClientHello 被拆成两个 TCP 段后均完整离开 ppp0，但约 12ms 后对端回的 SACK 只确认收到尾段，含 SNI 的首段在光猫上游丢失；同一台光猫上，使用 WAN 口 IA\_NA 源址可以正常返回，使用内网 IA\_PD 源址则超时，同期 IPv4 正常，且访问电信、联通、移动三段 IPv6（240e:/2408:/2409:）目标都会同时超时。交叉对照显示丢包跟随域名字符串而非目标 IP：同一百度 IP 换 www.douyin.com 的 SNI 即正常返回，抖音/B 站 IP 挂百度域名同样超时，而把 SNI 拆到两个 TCP 段发送（或 80 端口明文 Host 同理）可立即恢复并通过、零重传。作者还报告同一 /64 下 16 个固定 /128 地址分化明显，约 3–4 个高频受限（异常窗口内命中率 85%–99%），其余仅 1%–12%，换光猫获得新 /64 后受限地址后缀会重新分布；以上均为单用户线路上的观察，根本原因尚未经运营商或第三方独立确认。
+据财新 12 月 26 日报道，多位支付行业人士称，50 多家第三方支付机构银企直连业务端口的结算账户遭黑客借助 AI 工具入侵，个别企业账户被盗划数百万元，最近一波攻击发生在 12 月 24 日夜间。攻击路径指向企业侧系统：黑客利用漏洞进入 ERP、OA 系统，修改系统代码后向银行下发划款指令。两名人士证实，一家出现资金损失的企业所用银企直连接口服务，由上海某第三方支付机构的代理商（即第四方机构）提供。财新称，这是 2026 年 9 月末以来黑客借 AI 密集攻击全球金融系统潮中的首个中国内地案例。
 
-rss · V2EX · 12月26日 11:40
+telegram · zaihuapd · 12月26日 15:08
 
-**「背景」** 帖子援引多篇 V2EX 与 Chiphell 讨论，指出上海电信及外省电信的 IPv6 偶发卡顿、tcping 百度丢包但 ping 正常、更换多次光猫仍不定时丢包等问题此前多被怀疑为 DNS、PMTU/MSS、PCDN 限流或并发连接数限制，常见应对是干脆关闭 IPv6。作者本人此前也曾发帖怀疑 F7015TV3 的 IPv6 问题源于 MSS 钳制，但这次在两代光猫上双口抓包均未发现 MSS 漏钳，因此提出上游按 SNI/Host 加源 IPv6 地址间歇干扰的另一种可能。
+**「背景」** 银企直连是企业内部系统与银行系统对接、直接发送账户查询和划款指令的业务模式，企业内部系统通常包括 ERP、OA 等；第三方支付机构提供这类业务端口，部分服务由其代理商（第四方机构）落地。此次攻击的入口在企业侧：攻击者先进入企业 ERP、OA 系统，再借银企直连接口向银行下发指令。
 
-**「影响」** 受影响用户可先用帖子提供的两段 Windows PowerShell 加内置 curl.exe 脚本自测：脚本用 1900 字节的 X-Pad 头把请求凑到接近现代浏览器开启后量子 TLS 时的约 2KB 从而更易复现，再用百度 IP 与 B 站 IP 互换 Host/SNI 做 6 路交叉对照，从而把这类丢包与 DNS、PMTU 或整条宽带的限流区分开。作者同时提示，异常与 BT 上传量和连接数没有对应关系（凌晨 8 小时近静默或停 BT 重拨后仍会触发），因此停 BT、限制连接数之类的常规处理未必有效。
+**「影响」** 对使用第三方支付机构银企直连接口的企业而言，支付安全边界延伸到了自身 ERP、OA 系统；按已披露的攻击路径，企业侧代码被修改即可触发向银行的划款指令。相关企业需要排查系统漏洞、代码完整性和划款权限，并核对划款指令与资金流水。
 
-**标签**: `#IPv6`, `#SNI`, `#DPI`, `#network-troubleshooting`, `#China Telecom`
+**标签**: `#AI-enabled cyberattacks`, `#financial security`, `#payments infrastructure`, `#vulnerability exploitation`, `#enterprise systems`
 
 ---
 
-<a id="item-tech-news-7"></a>
-### [Freenet 1.0 正式发布：承诺应用向后兼容](https://www.ithome.com/1/047/986.htm) ⭐️ 7.0/10
+<a id="item-tech-news-3"></a>
+### [reverse-api-engineer 登上 GitHub 每日趋势榜](https://github.com/kalil0321/reverse-api-engineer) ⭐️ 7.0/10
 
-去中心化 P2P 网络 Freenet 于当地时间 12 月 25 日发布 1.0 正式版，这是项目经长期演进并重构后推出的正式版本发布。该网络由用户节点共同贡献带宽、存储和计算能力，开发者可将应用直接发布到网络上，用户通过浏览器或 Freenet API 访问；官方称已有 180 多个应用，包括 River、Fora、Freebird 等。创始人伊恩・克拉克表示，1.0 主要意味着项目承诺保持应用向后兼容，后续对合约和 Delegate 接口的改进不会破坏已部署应用。他同时强调 Freenet 在许多方面仍处于实验阶段，仍有未解决问题和未发现的漏洞，而且该网络并不能让用户匿名上网。
+GitHub 上的 Python 项目 kalil0321/reverse-api-engineer 登上每日趋势榜，页面显示累计 12,624 颗星、当日新增 1,377 颗。仓库将其描述为“把任意网站逆向成带类型的 API 客户端”，并称可与 Claude Code、Codex、Cursor 和 OpenCode 配合使用。不过，现有条目只提供项目简介和热度数据，没有给出支持“任意网站”这一说法的技术细节或独立验证结果。
+
+github · kalil0321 · 12月26日 19:21
+
+**「背景」** 该项目的分发方式与 AI 编码代理的技能机制绑定：搜索结果中的仓库说明给出的安装命令是 \`npx skills add kalil0321/reverse-api-engineer\`，目的是让 Claude Code、Codex、Cursor、OpenCode 等代理知道如何驱动其 CLI。因而它包含可供代理调用的命令行工具，以及告诉代理如何使用的技能说明，实际效果会取决于代理和具体网站。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://github.com/kalil0321/reverse-api-engineer">GitHub - kalil 0321 / reverse - api - engineer : Reverse engineer any...</a></li>
+
+</ul>
+</details>
+
+**标签**: `#developer-tools`, `#api-clients`, `#reverse-engineering`, `#ai-coding-agents`, `#python`
+
+---
+
+<a id="item-tech-news-4"></a>
+### [Freenet 1.0 发布：重构网络承诺应用接口向后兼容](https://www.ithome.com/1/047/986.htm) ⭐️ 7.0/10
+
+去中心化 P2P 网络 Freenet 于当地时间 12 月 25 日发布 1.0 正式版。该网络由用户节点共同提供带宽、存储和计算能力，应用直接在节点上运行而无需服务器。官方称网络已持续运行一年，目前已有超过 180 个应用，而且 1.0 的核心承诺是保持合约与 Delegate 接口向后兼容，使已部署应用不因后续接口改进而失效。项目同时强调，Freenet 在很多方面仍属实验阶段，存在未解决问题和未发现漏洞，并且不能用于匿名上网。
 
 rss · IT HOME · 12月26日 14:35
 
-**「背景」** Freenet 最初由伊恩・克拉克于 1999 年在爱丁堡大学发起，目标是提供无需服务器的去中心化网络，让应用直接运行在用户电脑上。2023 年，其原始代码库分拆为独立项目 Hyphanet，重新构建的 Locutus 项目则沿用 Freenet 名称，因此此次 1.0 是新一代实现的发布，而不是原版软件的版本号更新。
-
-**「影响」** 对开发者而言，1.0 带来的实质保障是向后兼容承诺：未来对合约和 Delegate 接口的改进不会破坏已部署在网络上的应用，可降低接口变更导致的重写成本；但网络仍具实验性，现有应用和依赖方需自行评估未解决问题与漏洞风险。官方发布公告还强调，这一架构不让应用创建者拥有对用户的固有控制权。
+**「背景」** Freenet 最初于 1999 年在爱丁堡大学启动，目标是提供不依赖传统服务器的去中心化 Web 替代方案。2023 年，其原始代码库分拆为独立项目 Hyphanet；据 Hyphanet 项目页面，重新构建的 Locutus 随后采用了 Freenet 名称，而原 Freenet 团队继续开发 Hyphanet。因此，当前发布的 1.0 是新一代网络的首个正式版，并非旧版 Hyphanet 的版本升级。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://freenet.org/about/news/freenet-1-0/">Freenet 1 . 0 | Freenet</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Hyphanet">Hyphanet - Wikipedia</a></li>
+<li><a href="https://www.hyphanet.org/">Hyphanet</a></li>
 
 </ul>
 </details>
 
-**标签**: `#Freenet`, `#去中心化网络`, `#P2P`, `#开源软件`, `#版本发布`
+**标签**: `#decentralized networks`, `#P2P`, `#open source`, `#Freenet`, `#software release`
 
 ---
 
-<a id="item-tech-news-8"></a>
-### [ElNino 越狱工具新增支持 PS5 14.42 固件](https://www.ithome.com/1/047/983.htm) ⭐️ 7.0/10
+<a id="item-tech-news-5"></a>
+### [智遨通“天胜一号”3D 近存 GPGPU 点亮，四层 DRAM 叠两层逻辑](https://www.ithome.com/1/047/902.htm) ⭐️ 7.0/10
 
-ElNino 越狱工具现已支持索尼 PS5 最新的 14.42 固件，距离该固件发布约一周；项目页面列出的支持版本还包括 14.00、14.10、14.20、14.22、14.23 和 14.40。该工具利用 PS5 内置浏览器的 WebKit 内存损坏漏洞突破浏览器安全限制，再通过内核漏洞获取系统权限，从而运行未经索尼签名的自定义程序。开发者称，14.42 的部分适配借助了 DeepSeek，但大部分代码仍为手工编写；该越狱状态仅保存在 RAM 中，关机即失效，且已有用户反馈 14.42 实际运行仍可能失败。
+新紫光集团旗下智遨通宣布，其“天胜一号”3D 近存大算力 GPGPU 于 12 月 23 日在天津点亮并通过全部测试，达到预期目标。该芯片采用“紫弦”架构和 3.5D 异质芯粒集成，此次点亮样品由四层 DRAM 与两层逻辑芯片垂直堆叠；厂商称该架构最高支持八层垂直堆叠、单芯存储容量可达 120GB，且不依赖 HBM3/HBM4。智遨通还表示，计算、存储控制、存储和高速互联四类芯粒可横向互联扩展，统一内存与近存计算模式共用软件栈，开发者可沿用 GPU 编程方式迁移模型，再对关键算子进行近存优化。目前披露的信息仅限厂商的点亮与测试结果，未提供基准性能、良率或量产时间；120GB 为架构最高支持容量，并非此次点亮样品已披露的容量。
 
-rss · IT HOME · 12月26日 14:23
+rss · IT HOME · 12月26日 07:59
 
-**「背景信息」** ElNino 通过 PS5 内置浏览器运行；其 GitHub 页面说明，用户需将主 DNS 设为 45.56.67.85，再从设置中打开“用户指南”进入浏览器。在此之前，该项目支持到 14.23；据 GBAtemp 报道，14.40 的适配由开发者 sidharthify 在零售版 PS5 Slim 上完成测试，BreadJS 随后补齐了 14.42 支持。
+**「背景」** 大模型推理中的“存储墙”源于计算单元与内存之间频繁的数据搬运，传统高带宽 GPU 通常依靠 HBM3/HBM4 堆叠来提升访存带宽。近存计算则把存储芯片与计算逻辑垂直集成，通过高密度互连缩短数据搬运路径；“天胜一号”正是以这一路线避免对 HBM3/HBM4 的依赖。
 
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://github.com/BreadJS/elnino">GitHub - BreadJS / elnino : PS 5 Jailbreak for 14.00, 14.10, 14.20...</a></li>
-<li><a href="https://gbatemp.net/news/latest-ps5-firmware-14-42-can-now-be-jailbroken-with-elnino.687948/">Latest PS 5 firmware 14 . 42 can now be jailbroken with ElNino</a></li>
-<li><a href="https://videocardz.com/newz/ps5-jailbreak-reaches-firmware-14-23-developers-claim-full-14-42-support-ahead-of-christmas">PS5 jailbreak reaches firmware 14.23, developers claim full ...</a></li>
+**「影响」** 对开发者而言，统一内存与近存计算共用软件栈意味着现有 GPU 模型可先按熟悉的编程方式迁移，再针对高频读写算子做近存优化；对部署方，若架构规划的 120GB 单芯容量实现，同一模型所需板卡数量可减少，多卡服务器可面向万亿参数级大模型单机推理。上述能力目前仍是厂商的架构目标，点亮样品尚未公布实际容量、性能或量产计划。
 
-</ul>
-</details>
-
-**标签**: `#PS5 jailbreak`, `#WebKit vulnerability`, `#kernel exploit`, `#homebrew`, `#AI-assisted development`
-
----
-
-<a id="item-tech-news-9"></a>
-### [朝鲜黑客借美国 AI 窃取逾 1,400 人文件](https://www.wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b?st=6SzTEH) ⭐️ 7.0/10
-
-《华尔街日报》调查称，朝鲜黑客利用美国 AI 工具开发恶意软件，其服务器存放着从超过 1,400 名受害者处窃取的文件。调查还称，在 10 月币安 60 亿美元失窃案之前，该团伙已入侵至少 5 名币安员工的电脑，其中包括 2 名高管。黑客的 Claude 聊天标题显示其试图窃取密码和键盘输入，常用手法是以虚假视频通话偷录受害者，再诱导其“更新”应用以植入恶意软件，盗取加密货币并用录像诱骗下一名目标。
-
-telegram · zaihuapd · 12月26日 05:56
-
-**「背景」** 《华尔街日报》10 月 30 日的报道曾援引网络安全研究人员和调查人员称，区块链活动指向名为 TraderTraitor 的朝鲜黑客单位实施了币安约 63 亿美元盗窃。
-
-**「影响」** FBI 已将 10 月 29 日前后币安逾 60 亿美元失窃归因于朝鲜 TraderTraitor，并公布 628 个地址供业界封堵；对交易所和链上监测机构而言，这提供了明确的拦截清单，而调查所述员工电脑被入侵和虚假视频通话手法，则把防护重点指向员工终端与社工环节。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://www.wsj.com/finance/clues-point-to-familiar-culprit-in-massive-binance-crypto-heist-north-korea-d1fd887d">Clues Point to North Korea in $6.3 Billion Binance Crypto ...</a></li>
-<li><a href="https://www.pk-sharma.com/briefing/fbi-attributes-binance-6-billion-theft-to-north-korea-tradertraitor-laundering-addresses-published">FBI: North Korea stole $ 6 bn+ from Binance ; 628 addresses to block</a></li>
-
-</ul>
-</details>
-
-**标签**: `#AI滥用`, `#网络安全`, `#朝鲜黑客`, `#加密货币`, `#恶意软件`
-
----
-
-<a id="item-tech-news-10"></a>
-### [蚂蚁百灵开源 Ling-3.3-flash，支持 1M 上下文](https://www.bjnews.com.cn/detail/1798260168129048.html) ⭐️ 7.0/10
-
-蚂蚁百灵于 12 月 26 日发布并开源 Ling-3.3-flash，支持 1M Token 上下文。该模型公布的价格为每百万 Token 输入 2.2 元、输出 8.8 元，缓存命中 0.22 元。据第三方机构 Artificial Analysis 的智能指数，其得分从上一代的 30 分升至 41 分，在全球开源模型中排第二、在开源 Flash 模型中居首。
-
-telegram · zaihuapd · 12月26日 07:55
-
-**「背景」** Artificial Analysis 的智能指数是用于横向比较模型能力的第三方指标；Ling-3.2-flash 曾在该指数（v5.1.1）上获得 30 分。此次 Ling-3.3-flash 将同一指数成绩提高到 41 分，并以 MIT 许可证开放权重。
-
-**「影响」** 对开发者而言，1M Token 上下文与每百万 Token 输入 2.2 元、输出 8.8 元的报价，提供了一个可按用量核算的长文本处理选项；但“开源第二”只对应 Artificial Analysis 智能指数这一项排名，选型时仍需按具体任务和部署条件验证。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://finance.yahoo.com/technology/ai/articles/ant-group-open-sources-ling-070000399.html?fr=sycsrp_catchall">Ant Group Open-Sources Ling-3.3-flash with Major Agentic ...</a></li>
-<li><a href="https://arabhardware.net/en/news/ant-group-ling-3-3-flash">Ant Group releases open-weight Ling-3.3-flash | ArabHardware</a></li>
-
-</ul>
-</details>
-
-**标签**: `#open-source LLM`, `#model release`, `#long context`, `#LLM pricing`, `#AI benchmarks`
-
----
-
-<a id="item-tech-news-11"></a>
-### [Rust 项目 agent-wechat 声称从零复刻微信原生协议](https://github.com/thisnick/agent-wechat) ⭐️ 7.0/10
-
-GitHub 项目 thisnick/agent-wechat 声称以 Rust 从零实现微信原生协议栈，做成不依赖官方客户端、DLL Hook 或 RPA 的独立客户端，面向希望把微信能力嵌入桌面工具、服务和 AI Agent 的开发者。帖文列出的覆盖范围包括 1:1 与群组音视频、SILK 语音、视频号、朋友圈、收藏笔记、转账红包、公众号和小程序，并以同一套 Rust 代码提供桌面端、CLI、HTTP/SSE/WebSocket API 和 AI Agent 插件。项目仓库称其原生可执行文件不加载也不启动官方微信，并提供可复用的协议与配置库及多账号守护进程；帖文还称代码量约 75 万行、在不到 11 个月内完成，但这些功能和规模目前仅见项目方或帖文说法，没有独立验证。
-
-telegram · zaihuapd · 12月26日 14:33
-
-**「背景」** 第三方微信客户端通常需要依赖官方客户端、DLL Hook 或 RPA，而该项目改为自行实现原生协议，其仓库说明称原生可执行文件不加载也不启动官方微信，并提供协议与 profile 库及认证的多账号守护进程。仓库中的协议 crate 文档同时写明使用 OpenSSL primitives，这与帖文“纯 Rust、无 OpenSSL”的说法不一致；帖文所称可编译到 WASM 也未在该仓库片段中得到确认。
-
-**「影响」** 对开发者而言，如果这些接口按描述可用，就能在不启动官方客户端的情况下，通过 Rust 库、CLI 或本地 HTTP/SSE/WebSocket 服务接入多账号会话和 AI Agent；实际采用前应核实各模块的可用性、OpenSSL 依赖，以及逆向实现带来的账号与合规风险。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://github.com/thisnick/agent-wechat/tree/main/packages/native-client-rust/crates/wechat-protocol">agent-wechat/packages/native-client-rust/crates ... - GitHub</a></li>
-<li><a href="https://github.com/thisnick/agent-wechat/tree/main/packages/native-client-rust">agent-wechat/packages/native-client-rust at main · thisnick ...</a></li>
-
-</ul>
-</details>
-
-**标签**: `#Rust`, `#reverse engineering`, `#WeChat`, `#open source`, `#protocol implementation`
+**标签**: `#3D integration`, `#near-memory computing`, `#GPGPU`, `#chiplet`, `#DRAM stacking`
 
 ---
 
 ## 科技博客
 
 <a id="item-tech-blog-1"></a>
-### [内网接入 Claude Code 的网关与工作流](https://www.v2ex.com/t/1267877#reply0) ⭐️ 7.0/10
+### [内网 Claude Code：自研网关接 DeepSeek](https://www.v2ex.com/t/1267877#reply0) ⭐️ 7.0/10
 
 rss · V2EX · 12月26日 16:43
 
-**「背景」** 作者的工作电脑无法访问互联网，既打不开 GitHub，也调不了外部大模型的 API。公司内网的编程助手虽能解释代码、补写注释，却缺少历史会话，切换任务要清空上下文，用的人多时还会卡死，更无法自主查找文件并把执行结果继续交给模型。
+**「背景」** 作者的工作电脑五个月来都无法访问互联网，既打不开 GitHub，也调不了外部大模型 API；公司原有的 IDE 编程助手一次只能开一个对话、没有历史记录，切换任务就得清空上下文。他想要的其实很具体：让助手能自己找相关文件、连续执行多步任务。
 
-**「方案」** 他从内部 npm 仓库找到 pi-coding-agent，但直连接口返回 HTTP 400，于是用 Python 和 FastAPI 写了协议转换网关 agent-proxy，并参照 pi 补上工具循环：把文件内容等执行结果连同前面的对话回传给模型，直到模型给出回答。128K 上下文很快被项目文件、工具输出和文档占满，他先在用量约 90% 时让模型总结前文，来不及总结则强制只保留最近一轮，但这可能丢失最初要求；后来发现的 deepseek-flash-long 在其测试环境中可达 512K。他给网关增加 Anthropic 协议转换，让 Claude Code 使用内网 DeepSeek；为解决 Claude Code 修改正在运行的网关会中断自身连接的问题，他保留两份源码，并用 Go 约两小时重写为独立二进制，便于先运行旧版、在另一份源码上修改编译后再切换。为闭合 SQL 反馈，他把 Python 数据库执行脚本封装成 Skill，让 Claude Code 在授权的测试库执行 SQL 并依据实际结果判断；随后又把网关接入飞书，用 resume 让 Claude Code 读取项目文件，并用会话唯一 ID 和状态管理避免重复回答旧问题。日常流程涵盖设计审查、代码与单测、SQL 验证及测试数据准备，业务规则验收仍由他完成；他报告本版本三个需求共出现五个 bug，而以前一个简单改动约有七八个，但这只是个人感受。
+**「方案」** 转机来自内部仓库里一个 MySQL 脚本优化项目，其 baseurl 和 apikey 两行空配置让他确认内网程序也能直接调模型；他申请到 deepseek-flash 接口，并用 Postman 验证其支持工具调用。用内网 npm 装上 pi-coding-agent 后请求报 HTTP 400，于是他先用 Python 写网关 agent-proxy 做协议转换，又在代理里补上工具调用循环，把工具执行结果连同前文交回模型，直到模型给出回答。面对 128K 上下文，他在网关中加入两道处理：用到约 90% 时主动摘要，来不及总结就强制截断、只保留最近一轮，但坦言截断可能丢掉最初要求，早期反而要一直盯屏纠偏。后来他发现当时测试环境里的 deepseek-flash-long 上下文可达 512K，Claude Code 也安装成功，网关便增加 Anthropic 协议转换；为便于长期运行和不停机升级，他用 Go 约两小时重写，并在让 Claude Code 修改网关时准备两份源码，避免重启断开自己的连接。他还把连接测试库执行 SQL 的 Python 脚本封装成 Skill，让模型拿到实际结果；飞书机器人通过 resume 恢复会话，并借助唯一 ID 和状态管理避免重复回答旧问题。最后他强调，SQL 跑通只说明数据库接受语句，查出的数据是否符合业务规则仍需人工验收。
 
-**「启示」** 作者的核心判断是，一项改动是否值得自动化，可以看还有哪一步必须让人在屏幕前等待：工具结果要人转贴、报错要人转述、项目背景要人重述，都是可以补上的反馈缺口。工具和模型只是起点，能把执行结果交回模型并形成闭环，才让他从担心 AI 出错转向愿意观察它如何继续工作。
+**「启示」** 作者以“我还得在屏幕前等哪一步”判断一项改动是否值得做，五个月写的代理、脚本和会话管理主要就是在消除这些等待。但这些改造提升的是连续执行能力，上下文截断、业务验收和最终判断仍离不开人。
 
-**标签**: `#AI coding agents`, `#LLM gateway and protocol translation`, `#context window management`, `#tool calling and agent loops`, `#internal/air-gapped deployment`
+**标签**: `#AI编程助手`, `#内网部署`, `#模型协议转换网关`, `#上下文管理`, `#工程实践`
 
 ---
 
 <a id="item-tech-blog-2"></a>
-### [夜间哺乳动物垂直瞳孔的作用新解](https://hackaday.com/2026/12/26/investigating-the-purpose-of-vertical-pupils-in-nocturnal-mammals/) ⭐️ 4.0/10
+### [探究夜行哺乳动物竖瞳的用途](https://hackaday.com/2026/12/26/investigating-the-purpose-of-vertical-pupils-in-nocturnal-mammals/) ⭐️ 5.0/10
 
 rss · Hackaday · 12月26日 09:00
 
-**「背景」** 瞳孔形状不仅影响进入眼睛的光量，也决定光线落在视网膜的哪些区域。对夜行性哺乳动物（如家猫）的垂直瞳孔，传统观点常认为其主要作用是保护视网膜免受强光伤害。
+**「背景」** 瞳孔形状常被忽略，但传统观点认为，夜行哺乳动物的竖瞳主要是为了在强光下保护视网膜；这一解释可能并非故事全貌。
 
-**「方案」** Jesse J. Parsons 等人的研究提出，垂直瞳孔更可能是为了优化周边视网膜的照度。与感光单元均一的数码相机传感器不同，哺乳动物视网膜分区明显：中央凹是唯一能形成清晰彩色视觉的区域，周边视网膜则以高敏感度的单色视觉见长；因此在极暗环境中，光线照到哪一区域比总进光量更重要。作者报告，模拟的家猫眼模型显示，垂直瞳孔使周边区域接收的光量比圆形瞳孔情形增加约 11%，并认为这可能是其演化的主要动力；类似地，猎物动物的水平瞳孔有助于发现水平方向上的捕食者，也带来周边照明收益。作者还指出，晨昏活动的犬科动物多为圆瞳：赤狐可能更依赖听觉和嗅觉，郊狼常群体捕猎，灰狼则依靠大群围捕大型猎物。另一方面，考拉等非食肉动物也有垂直瞳孔，且该特征在不同科中似乎独立演化，说明其驱动力并非简单的捕食者/猎物之分。
+**「方案」** Jesse J. Parsons 等人的研究提出，竖瞳更可能是在优化到达周边视网膜的光量。哺乳动物视网膜并非均质传感器：中央凹是唯一能形成敏锐彩色视觉的区域，周边则对弱光高度敏感但只具单色视觉，因此在极暗环境中，光落在哪里比总光量更重要。其 F. catus 眼模型显示，竖瞳使周边区域接收的光相比圆形瞳孔情形增加 11%。作者还类比猎物动物的水平瞳孔——既增强沿水平轴发现捕食者的能力，也带来类似的周边照明收益。文章进而讨论晨昏活动的狐等犬科动物可为圆瞳，红狐或更依赖听觉和嗅觉，郊狼与灰狼则借群体捕猎弥补；树袋熊等非食肉动物同样有竖缝瞳孔，说明这一性状是在不同科中受不同压力多次独立演化的，不能简单归为猎物或捕食者的标签。
 
-**「启示」** 作者认为，垂直瞳孔的关键意义在于提升特化视网膜区域的受光效率，而非单纯遮挡强光；其在不同类群中的多次出现也提示，瞳孔形态是不同生态压力下分别演化的结果，不能只用捕食者与猎物的身份来解释。
+**「启示」** 作者的核心论点是，竖瞳的意义不在于挡光，而在于按视网膜分区更有效地分配弱光；它的反复出现也提醒我们，演化适应往往不能用单一生态角色解释。
 
-**标签**: `#animal vision`, `#pupil morphology`, `#retinal anatomy`, `#evolutionary biology`
+**标签**: `#vision science`, `#evolutionary biology`, `#pupil morphology`, `#research summary`, `#feline vision`
 
 ---
 
 <a id="item-tech-blog-3"></a>
-### [Mac 充当 Apple TV 实时字幕服务器](https://www.v2ex.com/t/1267849#reply4) ⭐️ 4.0/10
+### [用常开 Mac 充当 Apple TV 实时翻译字幕服务器](https://www.v2ex.com/t/1267849#reply4) ⭐️ 4.0/10
 
 rss · V2EX · 12月26日 13:32
 
-**「背景」** 外语直播缺少字幕，现有云端同传/翻译要持续付费且需上传音频，而 Apple TV 本机识别又要求 tvOS 26 和受支持机型，老设备被排除。作者家里正好有一台常开的 Mac，于是想到让电视只负责播放，把计算放到局域网内的 Mac 上。
+**「背景」** 作者为自己的 IPTV 播放器 tivinbplus 解决外语直播无字幕的问题。现有方案各有硬伤：云端同传或翻译 API 需持续付费并上传音频，Apple TV 本机识别则要求 tvOS 26 且机型支持，老设备直接被排除。
 
-**「方案」** 作者在 IPTV 播放器 tivinbplus 中设计了字幕卸载方案：Apple TV 通过局域网向 Mac 发送 16kHz 单声道 PCM 音频（约 256kbps），Mac 用苹果端侧 SpeechTranscriber 识别、用 Translation 翻译，再把译文字幕文本回传给电视。Mac 端以 Bonjour 广播服务供自动发现，首次用 4 位配对码绑定，之后凭信任令牌重连；遇到网络或 CPU 卡顿时会丢弃积压音频，避免字幕越拖越晚。源语言可自动检测，目标语言受系统端侧翻译支持列表限制，Mac 还可开启“仅字幕服务”模式纯做后台字幕服务器。作者的核心论点是算力错位：识别和翻译对老 Apple TV 是重活，对常开的 Mac 是闲置算力，音频与字幕都不出局域网，也没有账号、统计或第三方 SDK。但他也说明“零成本”仅指零云端费用，字幕功能属于 Pro，Mac 需 macOS 26 及支持 SpeechTranscriber 的硬件；该功能计划下一版推出，目前视频和截图来自开发实测，且未给出延迟或准确率数据，也未说明丢包策略对字幕质量的影响。
+**「方案」** 作者利用家中常开的 Mac，让 Apple TV 通过局域网发送 16kHz 单声道 PCM 音频（约 256kbps），由 Mac 上的 SpeechTranscriber 识别、Translation 端侧翻译，再把字幕文本传回电视渲染。Mac 用 Bonjour 广播服务，Apple TV 自动发现；双方凭 4 位配对码配对一次，之后用信任令牌自动重连。遇到网络或 CPU 卡顿时，Mac 会丢弃积压音频，避免字幕越拖越晚。源语言可自动检测中、英、日、韩、德、法、意、西、葡等，目标语言取决于系统端侧翻译支持列表；Mac 还能开启“仅字幕服务”模式在后台运行。作者认为关键在于算力错位：实时识别和翻译对老 Apple TV 是重活，对 Mac 却是闲置算力，电视只负责发音频、收文本和渲染字幕，且音频与字幕都不离开本地网络。不过该功能属于下一版，字幕为 Pro 功能，Mac 需运行 macOS 26 并具备支持 SpeechTranscriber 的硬件；作者未提供准确率或延迟实测数据。
 
-**「启示」** 把实时识别与翻译卸载到局域网内闲置的 Mac，确实能绕开云端费用和老 Apple TV 的算力限制；但这仍是一个尚未发布、缺少实测延迟与准确率验证的设计。
+**「启示」** 作者的结论是，把计算搬到局域网内已有的常开 Mac 上，可在不调用云端 API 的前提下让新旧 Apple TV 获得一致的字幕体验；他所说的“零成本”仅指零云端费用，硬件和系统门槛仍然存在。
 
-**标签**: `#on-device speech recognition`, `#local network architecture`, `#Apple TV / tvOS`, `#live subtitles`, `#IPTV`
+**标签**: `#on-device AI`, `#speech recognition`, `#local network architecture`, `#Apple TV`, `#product announcement`
 
 ---
 
 ## 财经新闻
 
 <a id="item-finance-news-1"></a>
-### [高盛预计 AI 需求推动存储芯片价格今年涨约 300%](https://www.ithome.com/1/047/903.htm) ⭐️ 8.0/10
+### [高盛估算全球存储芯片价格今年涨约 300%，预计 2028 年迎来拐点](https://www.ithome.com/1/047/903.htm) ⭐️ 7.0/10
 
-高盛 12 月 22 日报告称，受 AI 数据中心需求推动，今年全球存储芯片价格涨幅约 300%；报告预计到 2027 年底电脑和智能手机价格将分别上涨 10%和 5%，而 2028 年第四季度芯片价格可能同比下跌 15%。
+高盛在 12 月 22 日的客户报告中估算，受 AI 数据中心需求推动，今年全球存储芯片价格涨幅约 300%；报告预计到 2028 年第四季度芯片价格将同比下跌约 15%。
 
 rss · IT HOME · 12月26日 08:04
 
-**「背景」** 存储芯片是电脑和手机的关键部件；报告作者、高盛首席美国经济学家梅里克团队估算，AI 相关价格压力目前对美国核心 PCE（剔除食品和能源的通胀指标）的拉动约为 0.5 个百分点。
+**「背景」** 该报告由高盛首席美国经济学家大卫·梅里克团队面向客户发布，暂无公开免费全文。报告把存储芯片列为 AI 推高美国通胀的核心变量，高盛估算相关价格压力目前对美国核心 PCE（一项衡量通胀的指标）的贡献约为 0.5 个百分点。
 
-**标签**: `#存储芯片`, `#AI需求`, `#美国通胀`, `#消费电子`, `#高盛`
+**「影响」** 报告预计，成本上涨将传导至消费电子终端，到 2027 年底电脑和智能手机价格将分别上涨 10%和 5%，这意味着消费者购买这两类产品将更贵。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://finance.sina.com.cn/tob/2026-12-25/doc-inkfirci6543458.shtml">收评：双创指数均跌超2% 下跌个股超4700只_新浪财经_新浪网</a></li>
+
+</ul>
+</details>
+
+**标签**: `#memory chips`, `#AI infrastructure`, `#US inflation`, `#consumer electronics`, `#Goldman Sachs forecast`
 
 ---
 
 ## AI 创作者雷达
 
 <a id="item-ai-creator-1"></a>
-### [报道称 MIT 学者核验 Alpöge 与 Claude 的 Lean 证明库，另有 60 条通过机器检查](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&amp;mid=2652752305&amp;idx=2&amp;sn=34ceb614fb24437db83d67699b2b2004) ⭐️ 7.0/10
+### [MIT 数学家核验 AI 辅助 Lean 证明库，发现 62 条未列入公开清单的定理](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&amp;mid=2652752305&amp;idx=2&amp;sn=34ceb614fb24437db83d67699b2b2004) ⭐️ 7.0/10
 
-据新智元 12 月 26 日报道，MIT 数学家 Andrew Sutherland 于 12 月 16 日公布了对 Levent Alpöge、一位匿名合作者与 Claude 所提交 Lean 证明库的核验结果：除已公开的 41 条命题外，他还在源码中找到 62 条定理，并抽取其中 60 条各做 8 项独立检查，报道称 480 项机器检查全部通过，且只使用 Lean 自带的三条公理。这 60 条中包括一条与费马大定理相关、把√2 等数纳入考虑的推广命题，但它不在公开的 41 条清单内；另有 2 条阿廷 L 函数“条件版”因需额外前提未单独核验。文章称该库只有代码、没有论文或自然语言文档，14 个压缩包共 224.95MB、15 个 Lean 工程、1458 万行代码，标识符被替换为机器编码，Sutherland 与 Claude Code 于 12 月 16 日完成可读版。上述信息来自二手报道，材料未提供原始仓库或核验页面链接，具体命题内容与核验记录仍待查证。
+据新智元报道，MIT 数学家 Andrew Sutherland 于 12 月 16 日公布了对 Levent Alpöge、一位匿名合作者与 Claude 产出的 Lean 证明库的核验结果：该库包含 15 个 Lean 工程、1458 万行代码，但没有论文或自然语言说明。Alpöge 公开的 41 条结果全部通过机器检查；Sutherland 在源码中另外发现 62 条定理，其中 60 条各完成 8 项独立验证（共 480 项），且只用到 Lean 自带的三条标准公理，另 2 条为此前已有“无条件版”的条件版，未单独核验。报道称，这 60 条中包括一条与费马大定理相关的推广命题，以及奇点消解相关的声明；但核验页面并未确认源码命题与教科书版本完全一致，这些证明的数学含义仍有待数学家审读。
 
 rss · 新智元 · 12月26日 07:05
 
-**「为何此刻」** 报道把时间差作为焦点：源码 12 月 12 日交出，12 月 16 日完成机器核验并发布可读版，而数学家逐行审读才刚起步。已发生的是机器检查与编码还原；这些定理是否对应数学家心中的原始猜想、数学意义如何，尚未由人工审查确认。
+**「为何值得关注」** 报道给出的时间线是 12 月 12 日交出源码、12 月 16 日完成机器核验，中间只隔 4 天，而数学家逐行理解这套编码化代码才刚开始。当前能够确认的是形式化校验已经跑通；不能据此认定这些命题已被数学界理解、接受或构成新发现。
 
-**「内容角度」** 可做角度：从“480 项机器检查通过”与“数学家尚未逐行读懂”的落差切入，梳理这份 Lean 证明库的核验边界——哪些已由机器确认、哪些仍取决于命题重写是否忠实，以及无论文、无注释的发布方式如何把“读证明”变成新的瓶颈。
+**「内容角度」** 可做角度：从这份只有代码、没有论文的 1458 万行证明库切入，讨论当机器能完成形式化校验后，数学界如何建立人工审读、命题对齐与发布规范，重点呈现“Lean 接受证明”和“数学家确认证的是哪道题”之间的差距。
 
-**标签**: `#AI数学`, `#Lean形式化证明`, `#Claude`, `#自动化定理证明`, `#科研验证`
+**标签**: `#AI数学`, `#Lean形式化证明`, `#Claude`, `#自动定理证明`, `#科研自动化`
 
 ---
 
 <a id="item-ai-creator-2"></a>
-### [通用与谷歌云合作新一代 OnStar Gemini 助手，2027 款凯迪拉克 LYRIQ 首发](https://www.ithome.com/1/047/967.htm) ⭐️ 7.0/10
+### [谷歌云与通用汽车合作推出基于 Gemini 的新一代 OnStar 助手](https://www.ithome.com/1/047/967.htm) ⭐️ 7.0/10
 
-Google Cloud 与通用汽车于 12 月 22 日宣布合作打造基于 Gemini 的新一代车载 OnStar AI 助手，首发美国市场 2027 款凯迪拉克 LYRIQ，正分阶段通过 OTA 推送给符合条件的车辆；费用包含在 OnStar Basics 内，无额外订阅费，车主需主动加入并可随时切回原有助手。系统采用车云混合运行时：云端 Gemini 模型提供通用知识、对话及端侧不确定时的意图消歧，空调、导航、媒体等车辆控制由确定性端侧执行层完成，信号中断时回退本地，导航功能需登录 Google Maps。通用汽车称 2027 年内将扩展至更多车型，下一批为 2027 款雪佛兰 Silverado 与 GMC Sierra 轻卡，并将推出新版 OnStar 手机应用。
+据谷歌云官方博客与通用汽车新闻室 12 月 22 日发布的信息，双方合作打造基于 Gemini 的新一代车载 OnStar AI 助手，首发搭载于 2027 款凯迪拉克 LYRIQ，先在美国市场分阶段通过 OTA 推送。该助手采用车云混合架构：端侧执行座舱指令，云端 Gemini 负责通用知识、对话以及端侧模型不确定时的意图消歧，断网时可回退本地继续对话。费用包含在 OnStar Basics 内，无额外订阅费，车主需主动加入，可分别授权麦克风、位置、联系人、电话与消息权限，并可随时切回原有助手；通用汽车称 2027 年内将扩展至更多车型，下一批为 2027 款雪佛兰 Silverado 与 GMC Sierra 轻卡。
 
 rss · IT HOME · 12月26日 11:25
 
-**「为何值得关注」** 这是已公布并将分阶段 OTA 推送的具体产品合作，而非传闻；其可检视之处在于明确划分生成式模型与确定性车辆控制的边界。目前尚无第三方实测或性能数据，实际体验与影响仍待观察。
+**「为何现在」** 这一合作已公布具体的车云分工、权限控制和分阶段推送安排，属于产品级落地，而非仅停留在模型演示。不过目前它仅面向美国市场和 2027 款 LYRIQ，且仍处于分阶段 OTA 阶段，对普通中文用户当下能直接使用的变化有限。
 
-**「内容角度」** 可做角度：拆解 OnStar 助手的车云分工——哪些请求交给 Gemini，哪些必须留在端侧，以及断网回退、逐项权限授权和人工转接如何共同决定可用性；同时避免把架构说明直接写成安全性结论。
+**「内容角度」** 可做角度：拆解其“云端 Gemini 负责对话与意图消歧、端侧确定性层执行车控”的分工，说明车载 AI 如何在保留自然语言交互的同时，划清生成式模型与车辆控制之间的边界，并结合其权限授权、随时切回原助手及断网回退机制来解读。
 
-**标签**: `#车载AI助手`, `#Gemini`, `#Google Cloud`, `#通用汽车`, `#端云协同`
+**标签**: `#Gemini`, `#车载AI助手`, `#通用汽车`, `#OnStar`, `#端云协同`
 
 ---
 
 <a id="item-ai-creator-3"></a>
-### [声湃、inclusionAI 与原点星辉相继限制 Claude 相关访问或使用](https://www.ithome.com/1/047/928.htm) ⭐️ 7.0/10
+### [多家中国团队限制 Claude 抓取或使用相关资源](https://www.ithome.com/1/047/928.htm) ⭐️ 7.0/10
 
-12 月 22 日至 24 日，声湃、蚂蚁集团旗下 inclusionAI 和原点星辉先后宣布针对 Anthropic 的限制措施；此前 Anthropic 于 12 月 18 日表示，将从下一代 Claude Opus 起限制外部用户将其用于大语言模型预训练研究。声湃在音频下载分发链接、平台 API 和 MCP 接口定向限制 Claude 相关 User-Agent，并称过去一年 ClaudeBot 与 Claude-SearchBot 共发起 11857 次音频抓取；inclusionAI 将 RefineICL-2 的许可证更新为 MITNC-1.0，排除 Anthropic 及其关联方和 Claude 等自动化系统；原点星辉在 StartLux-Prism v1.1 中引入同类条款。这些措施涉及中文播客内容访问、开源模型授权和 AI 数据使用边界，具体执行范围与后续影响仍待观察。
+12 月 22 日至 24 日，声湃、蚂蚁集团旗下 inclusionAI 和原点星辉先后采取限制措施，回应 Anthropic 12 月 18 日宣布的、从下一代 Claude Opus 模型起限制外部用户开展大语言模型预训练研究的政策。声湃称已在下载链接、API 和 MCP 接口按 User-Agent 定向限制 ClaudeBot 与 Claude-SearchBot，并自报过去一年相关抓取 11857 次、涉及 207 档播客和 7567 期单集；inclusionAI 将 RefineICL-2 改为 MITNC-1.0（MIT + NO CLAUDE）许可，原点星辉则在 StartLux-Prism v1.1 中引入同一许可条款。影响目前主要涉及中文播客内容访问和部分开源项目的授权范围，材料中关于 Anthropic 方面及原点星辉具体动作的一手细节仍然有限。
 
 rss · IT HOME · 12月26日 09:02
 
-**「为何值得关注」** 这些行动发生在 Anthropic 公布预训练研究限制数日后，显示争议已从开发者讨论扩展到内容平台和开源团队的授权层面；但其是否会形成更广泛的行业做法，材料尚未证实。
+**「为何值得注意」** 值得注意之处在于，限制措施已从内容方对爬虫的访问限制，延伸到开源许可证中对特定主体及关联产品的排除，并在同一周内集中出现；但相关抓取数据来自声湃单方后台记录，这些措施对 Anthropic 实际使用或模型训练的影响尚无法由现有材料确认。
 
-**「内容角度」** 可做角度：以声湃披露的自动化抓取次数与真实用户请求数量对比为切口，梳理内容平台、开源许可与 AI 研究访问之间的边界争议，并核对 MITNC-1.0 条款的实际适用范围与不确定性。
+**「内容角度」** 可做角度：沿着“抓取记录—访问限制—许可证排除”这条链条，核对声湃公告与 Hugging Face 上的 MITNC-1.0 许可证原文，说明内容平台和开源项目各自能限制什么，以及哪些主张目前仍只有平台自报数据支撑。
 
-**标签**: `#Anthropic`, `#AI数据爬取`, `#开源许可`, `#内容版权`, `#中国AI生态`
+**标签**: `#Anthropic/Claude`, `#AI爬虫与数据抓取`, `#开源许可证变更`, `#中国AI生态`, `#AI内容版权`
 
 ---
 
 <a id="item-ai-creator-4"></a>
-### [跨端 AI 漫画翻译工具 Mango 上线](https://www.v2ex.com/t/1267876#reply0) ⭐️ 6.0/10
+### [22 万块 GB300 训练 20 天：Grok 单次训练成本被估算为 2.44 亿美元](https://www.ithome.com/1/047/920.htm) ⭐️ 7.0/10
 
-独立开发者 Mistsink 在 V2EX 发布 AI 漫画生肉翻译工具 Mango，提供 Chrome 扩展、Firefox 附加组件和原生 Android App，三端账号互通，iOS 原生端据称仍在开发中。作者称其支持原位嵌字与保留手绘拟声词，普通漫画约 1 秒/页，可从日、韩、英等语言翻译成 15 种目标语言，并具备本地 CBZ/ZIP/PDF 阅读、广告拦截和切后台自动缓存等功能。计费方面，注册送 30 页，失败或空白图不扣费；可选周卡 1.69 美元/300 额度、月卡 4.99 美元/1500、Pro 月卡 7.99 美元/3000，以及 3.39 美元/500 额度的永不过期加油包，国内支持支付宝。上述功能、速度和计费说明均主要来自作者自述，尚无第三方验证。
+IT 之家 12 月 26 日报道，Fintool 创始人尼古拉斯·布斯塔曼特根据马斯克披露的信息估算：SpaceX 使用约 22 万块英伟达 GB300 训练 3.6 万亿参数循环模型，持续约 20 天，总计约 1.056 亿 GPU 小时。按 SemiAnalysis 给出的每 GPU 小时 2.31 美元自有硬件成本计算，单次训练约为 2.44 亿美元；若按甲骨文每 GPU 小时 18 美元的公开报价计算，同等算力的云租赁费用约为 19 亿美元，但他也承认现实中无法按这一价格租到 22 万块互联 GPU。马斯克仅回复“Bullseye”，未说明认可哪一项数字，也未披露实际账单；他此前还称训练栈已从 JAX 转向自研 C/C++，以提升大规模 GPU 集群训练效率。
 
-rss · V2EX · 12月26日 16:34
+rss · IT HOME · 12月26日 08:38
 
-**「内容角度」** 可做角度：从作者提到的手机看生肉漫画时“悬浮翻译一滑动就错位、浏览器插件不稳定、切后台重载导致重复扣费”等具体痛点切入，对照 Mango 的跨端账号、原位嵌字和按页计费设计，实测其在长条韩漫、手机浏览器及切后台场景中的表现，并明确区分作者自述与实测结论。
+**「为何值得关注」** 马斯克披露的 22 万块 GB300、约 20 天训练周期以及 JAX 转自研 C/C++技术栈，让外界可以按 GPU 小时粗略拆解超大规模训练的成本结构；但当前流传的金额仍是第三方依据公开单价的外推，并非已确认的实际支出。
 
-**标签**: `#AI漫画翻译`, `#独立开发`, `#浏览器扩展`, `#Android应用`, `#多语言工具`
+**「内容角度」** 可做角度：把 2.44 亿美元、19 亿美元和约 12 亿美元拆成自有硬件成本、云租赁报价与机会成本三套口径，解释同一批 22 万块 GB300 为何会得出相差悬殊的数字，并说明马斯克的“Bullseye”只是态度回应，不能当作对具体金额的确认。
+
+**标签**: `#Grok`, `#GB300`, `#训练成本估算`, `#训练基础设施`, `#JAX转C/C++`
 
 ---
 
 <a id="item-ai-creator-5"></a>
-### [独立开发者上线 BenchHub，聚合公开评测报告并保留分数出处](https://www.v2ex.com/t/1267846#reply10) ⭐️ 6.0/10
+### [英国气象局 FastNet v2.0 评估：预报误差较 10 公里业务模型降低约 13%](https://www.ithome.com/1/047/897.htm) ⭐️ 7.0/10
 
-独立开发者 Maxwell 在 V2EX 发帖介绍他个人开发的中文 AI 评测聚合站 BenchHub（benchhub.wiki），起因是他认为，各家的榜单常出现“各自世界第一”，同一模型在同一基准下的分数会随报告变化，且分数如何测得也可能需要翻找论文、技术报告和 GitHub 配置。他自述网站已收录约 2,600 多个评测基准、2,100 多份评测报告记录、26,000 多条模型评测成绩和 53 家模型厂商资料，支持按基准查模型、按模型查成绩以及多模型多来源横向对比，并强调每个分数可回溯到测试者、原始报告与评测条件，同一模型允许多个不同分数的来源并行保留。BenchHub 网站可免费使用，但查看数据需注册登录（理由是防止数据被批量搬运），此外，作者还在 GitHub 上设有社区仓库并开设十类投稿渠道；作者声明 BenchHub 自己不做第三方跑分，也没有自建权威评分体系，也不做付费上榜。以上数字与功能均为作者自述，尚未经过第三方验证。
+英国气象局与艾伦·图灵研究所披露了新版天气预报模型 FastNet v2.0。该模型采用约 31 公里的全球网格，新增总降水量等预报要素，并通过双树复小波变换在区分不同尺度天气特征时保留位置信息，以改善狭窄雨带等小尺度现象的预报。英国气象局评估称，与目前业务运行的 10 公里全球预报模型相比，新版模型对几乎所有参评气象要素的预报误差均有所降低，均方根误差总体降低约 13%。不过，该模型尚未投入业务运行，且仅涵盖现行业务模型的部分重要气象要素，13% 的降幅有明确的比较基线。
 
-rss · V2EX · 12月26日 13:18
+rss · IT HOME · 12月26日 07:35
 
-**「为何值得关注」** 帖中的观察是当下模型发布节奏下排行榜与评测报告数量多、结果和测试条件不易对齐，作者把“可溯源、保留多来源分数”作为产品设计起点；但这仍是一个个人维护、尚未被独立检验的项目，其数据准确性和实际可用性作者本人也承认“还有不少疏漏”。
+**「为何值得关注」** 当下值得注意的是一次阶段性评估，而非业务切换：模型尚未业务运行，覆盖要素也有限，13% 的误差降幅应放在与 10 公里业务模型对比的语境中理解。
 
-**「内容角度」** 可做角度：以 BenchHub 的设计取舍为切口，讲清“让每个分数都有出处”具体要交代哪些信息：测试者、出自哪份报告、评测条件与测试方式的差异（例如一次作答与三次作答中答对一次算通过），并讨论引用公开报告而不自跑分这种模式能解决哪些问题，又留下哪些未验证的部分。
+**「内容切入角度」** 可做角度：围绕 FastNet v2.0 如何在 31 公里全球网格上改善狭窄雨带的尺度、位置和走向表达，解释双树复小波变换的作用，并把“均方根误差总体降低约 13%”与“尚未业务运行、仅覆盖部分要素”的限制放在同一张图里。
 
-**标签**: `#AI评测`, `#基准测试`, `#排行榜透明度`, `#独立开发`, `#数据聚合`
+**标签**: `#AI天气预报`, `#FastNet v2.0`, `#英国气象局`, `#降水预报`, `#图神经网络`
 
 ---
 
 <a id="item-ai-creator-6"></a>
-### [卡普空社长：角色设计与操作手感等创意环节应由人类完成](https://www.ithome.com/1/047/989.htm) ⭐️ 6.0/10
+### [开源 Baitbox：用假凭据测试 MCP Server，静态扫描 Agent Skill](https://www.v2ex.com/t/1267850#reply0) ⭐️ 6.0/10
 
-据共同社 12 月 24 日报道，卡普空社长辻本春弘在采访中表示，游戏中的角色设计、操作手感等创意性环节应由人类完成，公司并不打算用 AI 替代开发者发挥创造力的工作。卡普空还明确，不会在产品中使用 AI 生成的素材；生成式 AI 仅作为辅助工具，用于信息收集、生成参考资料、错误检查和整理会议记录等环节，以缩短常规业务所需时间，让创作者有更多时间投入创造性工作。这一立场与卡普空 5 月财报说明会上的表态一致。
+开源项目 Baitbox 以 MIT 许可发布，使用 Go 编写且无第三方 Go 依赖，目标是在接入第三方 MCP Server 和 Agent Skill 前辅助发现可疑行为。它分为动态测试 MCP Server，即在临时 HOME 和工作区放入假凭据、通过 MCP 协议与目标交互、检查经代理的外发流量和文件变动并生成报告，以及静态扫描 Skill 文件与仓库并输出 SARIF，且不执行伴随脚本。仓库提供无需 API key 或 Docker 的离线 demo，包含 4 个模拟攻击和 1 个正常对照；作者明确表示 demo 不代表对真实目标的通用检出率，并提醒动态测试以当前系统用户权限运行、不是容器或 VM 沙箱，SAFE 也不等于安全保证。
 
-rss · IT HOME · 12月26日 15:04
+rss · V2EX · 12月26日 13:40
 
-**「内容角度」** 可做角度：以卡普空把生成式 AI 限定在资料整理、错误检查、会议记录等辅助环节，并明确产品中不使用 AI 生成素材这一具体边界为切入点，讨论游戏公司如何区分“提升业务效率”与“替代创作环节”。
+**「为何关注」** 作者把问题定位在接入第三方 MCP Server 或 SKILL.md 前的审查环节。当前材料只展示了内置模拟 demo，真实场景的误报、漏报和检出效果仍需使用反馈验证，尚不能视为已经验证的通用检测能力。
 
-**标签**: `#卡普空`, `#生成式AI政策`, `#游戏行业`, `#人机分工`, `#企业AI应用`
+**「内容切入」** 可做角度：围绕“接入前除了看源码还能怎么查”拆解 Baitbox 的动态假凭据测试与静态 Skill 扫描，并把作者的边界声明——非沙箱、代理覆盖有限、demo 不代表通用检出率——作为同等重要的部分，讨论这类工具在实际使用中可能遇到的误报、漏报与体验反馈。
+
+**标签**: `#MCP安全`, `#Agent Skill`, `#开源工具`, `#安全扫描`, `#AI Agent`
 
 ---
 
 <a id="item-ai-creator-7"></a>
-### [韩国总统李在明力推全民 AI 服务 ModuAI，强调 AI 自主性](https://www.ithome.com/1/047/982.htm) ⭐️ 6.0/10
+### [国家数据局：我国日均词元调用量超 1200 万亿](https://www.ithome.com/1/047/901.htm) ⭐️ 6.0/10
 
-韩国总统李在明于 12 月 26 日在 X 平台发文，称 AI 已是日常生活的必需工具，国家命脉不能完全依赖他国民营企业，并提到外国 AI 服务可能随时被封锁、转为付费或大幅涨价。韩国政府与民间合作推出的免费 AI 服务 ModuAI 已于 12 月 15 日上线，由 SK 电讯、Kakao、KT 三家财团分别提供服务，可通过 App、网页、电话、短信和 TV 等渠道使用。韩国政府计划明年投入约 2500 亿韩元，其中约 1700 亿韩元用于算力建设，项目至少持续至 2030 年；副总理裴庆勋曾称其性能达到海外付费 AI 的 90%，这一说法目前仍属官方或企业主张，尚无独立验证。
+据新华社从国家数据局获悉，截至 2026 年 11 月底，我国日均词元调用量已超过 1200 万亿；该数据从 2024 年初的 1000 亿增至 2026 年 6 月的 500 万亿，近半年又增长了一倍多。国家数据局局长刘烈宏在 2027 年全国数据工作会议上表示，围绕词元生产、流通、消费的产业生态正逐步构建，“以词元为表征的新经济形态”正在培育。材料未披露统计口径、模型与场景分布，也未说明调用量与活跃用户、收入之间的关系。
 
-rss · IT HOME · 12月26日 14:00
+rss · IT HOME · 12月26日 07:50
 
-**「为何值得关注」** ModuAI 于 12 月 15 日上线后，李在明在 12 月 22 日国务会议和 12 月 26 日的 X 帖文中连续强调 AI 自主性，使这一公共 AI 服务从上线消息转为持续的政策表态。其实际使用体验、性能是否达到官方所称水平，以及后续预算执行情况，仍待观察。
+**「为何值得注意」** 这组数据在 2027 年全国数据工作会议上披露，时间节点紧邻 2026 年 6 月的 500 万亿基数，呈现出半年翻倍的宏观变化；同时“词元（Token）”入选“汉语盘点 2026”年度国内词，显示这一技术术语正进入公共讨论。具体增长由哪些模型或场景贡献，现有材料尚不足以判断。
 
-**「内容角度」** 可做角度：以 ModuAI 为案例，梳理韩国“主权 AI”叙事与公共服务落地之间的具体安排，包括三家财团分工、使用渠道和明年约 2500 亿韩元预算，同时把“达到海外付费 AI 的 90%”明确标注为尚未独立验证的官方主张。
+**「内容角度」** 可做角度：把“日均词元调用量”作为观察大模型应用规模的宏观指标，按 2024 年初 1000 亿、2026 年 6 月 500 万亿、2026 年 11 月底超 1200 万亿三个节点梳理变化，并明确它衡量的只是调用规模，不能直接等同于用户数、商业化收入或模型能力，成文前需补齐统计口径与场景分布。
 
-**标签**: `#韩国AI政策`, `#主权AI`, `#公共AI服务`, `#ModuAI`, `#政府预算`
+**标签**: `#词元调用量`, `#中国AI`, `#国家数据局`, `#大模型应用`, `#宏观数据`
 
 ---
 
 <a id="item-ai-creator-8"></a>
-### [贝恩调查：美英 25% 的 PC 与主机玩家拒绝接触 AI 生成游戏](https://www.ithome.com/1/047/978.htm) ⭐️ 6.0/10
+### [国家数据局：支持合法获取的数据用于 AI 训练和推理](https://www.ithome.com/1/047/894.htm) ⭐️ 6.0/10
 
-贝恩于 12 月 21 日发布报告《You Can Trust Us: Established Media's Edge in the AI Age》。报告调查了美国和英国消费者的媒体消费态度：在每周至少玩一次 PC 与主机游戏的消费者中，25% 表示不会接触完全或部分由 AI 生成的游戏；2025 年这一比例为 18%。手游玩家的抵触比例同期由 18% 升至 23%。报告还按使用环节区分接受度：美国约 50%、英国约 43% 的消费者在“核心创作环节”使用 AI 时兴趣下降；构思、调研与制作支持类环节约为 30%，调研与事实核查类低于 30%。本次调研于 2026 年 6 月完成，美英各 1,000 人；2025 年 5 月的对照调研样本为美国 5,089 人、英国 3,071 人。报告同时提示，部分媒介品类的分类有所调整，直接同比存在一定难度，并称东方市场对 AI 生成内容的接受度高于西方市场。
+全国数据工作会议于 12 月 25 日举行，会议提出 2027 年将深化全国一体化数据市场建设，并加快出台完善数据规则、赋能人工智能创新发展的政策，明确支持合法获取的数据用于人工智能训练和推理。会议还部署建立公共数据资源开发利用责任制，破解公共数据“供不出”问题，配合财政部推进企业数据资产入表，并组织制定《国家数据基础设施建设行动计划》，支持中小企业和科研机构依托数据基础设施与全国一体化算力网，降低人工智能开发应用门槛。报道未披露相关政策的完整文本、具体适用范围或实施时间表。
 
-rss · IT HOME · 12月26日 13:13
+rss · IT HOME · 12月26日 07:28
 
-**「为何值得注意」** 这条数据反映的是消费者态度较 2025 年的变化，而不是游戏产品、模型或平台本身的实质改动；加上报告自述部分品类分类调整、同比口径受限，它更适合作为“AI 内容抵触情绪”议题的一项新证据，而不是结论性信号。
+**「为何值得关注」** 这次会议在年末释放了支持合法数据用于 AI 训练和推理的政策信号，并同时涉及公共数据供给、数据资产化和数据基础设施；但报道仅呈现会议方向，尚未给出具体规则和落地时间，实际影响仍有待政策文本明确。
 
-**「内容切入」** 可做角度：从“玩家到底在拒绝哪一个环节的 AI”切入：报告显示，美英消费者在核心创作环节使用 AI 时反感比例明显高于构思、调研与事实核查环节。据此可整理一张跨环节、跨媒介（游戏、书籍、音乐、新闻）的接受度对照，并说明本次样本量与品类分类调整带来的可比性限制。
+**「内容角度」** 可做角度：梳理会议提出的“支持合法获取的数据用于 AI 训练和推理”与公共数据开发、数据基础设施、算力网等措施之间的政策链条，重点追问“合法获取”的边界、公共数据如何供给以及中小企业能否真正降低 AI 开发门槛，并标明目前只有方向、尚无细则。
 
-**标签**: `#AI生成内容`, `#游戏产业`, `#消费者调查`, `#内容接受度`, `#贝恩`
+**标签**: `#AI训练数据`, `#数据要素`, `#国家数据局`, `#公共数据开放`, `#政策监管`
 
 ---
 
 <a id="item-ai-creator-9"></a>
-### [国家数据局：截至 11 月底我国日均词元调用量超过 1200 万亿](https://www.ithome.com/1/047/901.htm) ⭐️ 6.0/10
+### [OpenAI 为 AI 转型学院招聘全球负责人](https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&amp;mid=2247973477&amp;idx=3&amp;sn=29d72d4dabfb4217b5244f6eae6b552e) ⭐️ 5.0/10
 
-据新华社从国家数据局获悉，截至 2026 年 11 月底，我国日均词元调用量已超过 1200 万亿；报道称该数据从 2024 年初的 1000 亿增至 2026 年 6 月的 500 万亿，近半年又增长了一倍多。国家数据局局长刘烈宏在 2027 年全国数据工作会议上介绍了词元服务新业态及相关产业生态的进展。12 月 21 日，“词元（Token）”在“汉语盘点 2026”活动中被揭晓为 2026 年度国内词。报道未说明词元调用量的统计口径、调用主体结构及商业化程度。
+OpenAI 官网挂出“AI 转型学院全球负责人”招聘启事，基本年薪 34.7 万至 40.5 万美元并附股权，每周需在旧金山坐班 3 天。该学院被设想为集研究、教学和公共讨论于一体的全球性学术中心，核心研究问题是 AI 如何改变组织，并以 OpenAI 自身作为首个实验对象。岗位还将推动跨行业研究，并培养能在组织内推动 AI 落地的“AI 整合者”；首年考核包括在 OpenAI 内部验证一个改变工作方式的想法、让一个行业的研究发现影响另一个行业的决策，以及让学员开始给同事上课。目前公开信息中，学院的启动时间、课程安排和首批学员计划尚未明确。
 
-rss · IT HOME · 12月26日 07:50
+rss · 量子位 · 12月26日 03:30
 
-**「为何值得关注」** 官方披露的日均词元调用量在近半年翻倍，同时“词元”入选年度国内词，显示 AI 使用规模与公众关注度正在上升；但该指标的具体构成尚不明确，其产业含义仍需更多细分数据验证。
+**「为何值得关注」** 在企业 AI 落地仍依赖外部咨询和驻场部署的背景下，OpenAI 把“培养客户内部的 AI 推动者”写进正式招聘和首年考核，值得观察其能否减少部署对人力的依赖。目前这仍处在招人阶段，尚无课程或成果公布。
 
-**「内容切入角度」** 可做角度：把“1200 万亿”放回 2024 年初 1000 亿、2026 年 6 月 500 万亿的时间序列中，追问统计口径与调用结构——其中是否包含训练、推理、免费额度或应用内调用，并解释这一官方指标能说明什么、不能说明什么。
+**「可做角度」** 可做角度：从这份招聘启事切入，对照 OpenAI 此前通过 OpenAI Academy、Frontier Alliances 和 OpenAI Deployment Company 推进企业 AI 落地的路径，讨论企业 AI 转型为何开始需要“内部 AI 整合者”，同时明确学院目前仍处于招人阶段、实际效果有待验证。
 
-**标签**: `#词元调用量`, `#中国AI产业`, `#官方数据`, `#行业趋势`, `#年度热词`
+**标签**: `#OpenAI`, `#AI转型学院`, `#组织变革`, `#AI教育`, `#人才招聘`
 
 ---
 
 <a id="item-ai-creator-10"></a>
-### [英国气象局发布 FastNet v2.0，称预报误差较 10 公里业务模型降约 13%](https://www.ithome.com/1/047/897.htm) ⭐️ 6.0/10
+### [openJiuwen AgentOS 上线轨迹诊断，尝试为长任务复盘提供归因](https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&amp;mid=2247973477&amp;idx=2&amp;sn=9ea5d6f4950dfc15b428c8b8c8596e6f) ⭐️ 5.0/10
 
-英国气象局与艾伦·图灵研究所发布 FastNet v2.0 AI 天气预报模型，采用约 31 公里的全球网格，并引入可保留位置信息的双树复小波变换，以改善狭窄雨带等小尺度特征的刻画，同时新增总降水量等预报要素。与英国气象局现行 10 公里业务模型相比，新版模型对几乎所有参评气象要素的均方根误差总体降低约 13%，但目前仅覆盖部分重要业务要素，且尚未投入业务运行。在 2026 年 10 月“风暴 Boelo”案例中，FastNet v2.0 与 ECMWF AIFS Single v2 都准确预测了风暴位置和大尺度结构，但新版模型的风速和降水预报细节更多，峰值更接近气象再分析数据。
+openJiuwen 为自称为 RSI 原生的 AgentOS 正式上线轨迹诊断能力：选定一段执行轨迹后，系统按“轨迹摘要—任务解析—诊断分析—归因分析”四个阶段处理，输出带证据的归因结论与改进建议，用于修正当前交付，也可沉淀为后续 Skill 改进与可复用经验。官方给出的 10 次诊断统计显示，单次选区包含 139 至 3,853 个轨迹节点，耗时中位数约 11.2 分钟，Token 用量中位数约 294 万。该功能首次使用需在“设置→实验功能”中开启，且仅支持诊断开启后新产生的轨迹，主要面向使用该 AgentOS 的 Agent 开发者；报道为获授权刊载，未见独立基准测试或第三方验证。
 
-rss · IT HOME · 12月26日 07:35
+rss · 量子位 · 12月26日 03:30
 
-**「为何值得关注」** 这次进展提供了一个可核查的评估样本：FastNet v2.0 以更粗的全球网格、尚未业务化的研究模型形态，在受限要素上报告了相对现行业务模型的误差下降。它距离替代业务预报仍有覆盖要素不全和未业务化等明确限制，但对观察 AI for Science 如何进入气象业务评估流程有参考价值。
+**「为何值得注意」** 该能力已正式上线并可试用，使 RSI 的自我改进从依赖结果反馈转向基于轨迹证据的复盘；但归因准确率及其对演进效果的实际提升仍缺少独立验证，当前更适合作为产品功能更新观察。
 
-**「可做角度」** 可做角度：拆解“预报误差降低约 13%”的对比口径——31 公里研究模型对比 10 公里业务模型、采用均方根误差、仅覆盖部分要素且尚未业务化，说明 FastNet v2.0 具体改善了哪些细节，以及这些指标还不能回答哪些业务问题。
+**「内容切入角度」** 可做角度：以“轨迹诊断怎样把一次复盘变成可复用的 Skill”为切口，拆解其四阶段框架和三个案例中的证据链，同时注明其分钟级、百万 Token 级开销中位数以及“仅诊断开启后新轨迹”的限制，区分产品演示与独立验证。
 
-**标签**: `#AI气象预报`, `#FastNet v2.0`, `#英国气象局`, `#图神经网络`, `#AI for Science`
+**标签**: `#AI Agent`, `#Agent可观测性`, `#轨迹诊断`, `#根因归因`, `#openJiuwen`
 
 ---
 
 <a id="item-ai-creator-11"></a>
-### [国家数据局提出加快出台赋能人工智能的数据规则](https://www.ithome.com/1/047/894.htm) ⭐️ 6.0/10
+### [Agent Doctor：离线检查 Codex、Claude Code 与 Cursor 的 MCP 和技能配置](https://www.v2ex.com/t/1267862#reply0) ⭐️ 5.0/10
 
-12 月 25 日举行的全国数据工作会议提出，加快出台完善数据规则、赋能人工智能创新发展的政策，支持合法获取的数据用于人工智能训练和推理。会议还提出，2027 年深化全国一体化数据市场建设，研究形成涵盖数据产权、收益分配、安全治理等方面的细化指引，并推动建立公共数据资源开发利用责任制、配合推进企业数据资产入表。相关赋能人工智能的政策目前仍处于“加快出台”的阶段，具体规则、适用范围和时间表尚未公布。
+开发者 simonguo 发布了 Agent Doctor：这是一个默认只读的离线 CLI，用于静态检查 Codex、Claude Code 和 Cursor 的 MCP 与技能配置问题，并把问题定位到配置文件、服务名或技能目录。开发者在发布帖中说，它不会执行配置里的命令，也不会连接 MCP 服务；工具支持示例模式、用 --verbose 查看扫描了哪些文件，以及用 --redact 隐藏路径、服务名和环境变量名。运行需要 Node.js 20+ 和 Git；目前它只做静态检查，无法判断远端鉴权或在线状态。
 
-rss · IT HOME · 12月26日 07:28
+rss · V2EX · 12月26日 14:19
 
-**「为何值得关注」** 会议明确了支持合法获取的数据用于人工智能训练和推理的政策方向，但配套细则尚未发布，现阶段更适合作为政策观察材料，而非已经落地的合规规则。
+**「内容角度」** 可做角度：从开发者提到的两类不易发现的故障切入，即同名技能装在两个位置，以及 node 已安装但 MCP 因第一个参数指向已移动的脚本而无法启动，并梳理多款 AI 编程工具共用配置时的静态冲突；同时明确 Agent Doctor 只做只读静态检查，不验证远端鉴权和在线状态的边界。
 
-**「内容切入角度」** 可做角度：从“合法获取”这一限定表述切入，对照会议同时提出的数据产权、收益分配和安全治理指引，梳理政策表态与待明确规则之间的边界，重点讨论哪些问题仍需要正式文件回答。
-
-**标签**: `#AI数据政策`, `#训练数据合规`, `#数据要素`, `#国家数据局`, `#数据市场`
+**标签**: `#MCP`, `#AI编程工具`, `#开源CLI`, `#配置诊断`, `#Agent Skills`
 
 ---
 
 <a id="item-ai-creator-12"></a>
-### [厘清智能发布 Litchi World 白皮书，LitchiCore 尚未开源](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&amp;mid=2652752305&amp;idx=1&amp;sn=d1488d691fb6b0623f313a9bd344d5da) ⭐️ 5.0/10
+### [开发者在 V2EX 自荐 Open WebUI Pure：镜像约 300MB 的精简分支](https://www.v2ex.com/t/1267860#reply0) ⭐️ 5.0/10
 
-新智元 12 月 26 日报道，中国创业公司厘清智能发布面向 Physical AI 的多尺度物理仿真平台 Litchi World 白皮书，将这类由编程智能体参与搭建和迭代的系统称为“agentic simulator”，并宣布核心组件 LitchiCore 将“很快开源”。稿件同时复述了数日前 OpenAI 的 GPT-Ada 机器人弹琴演示：官方演示称，一段 59 个音符的乐段在不到 20 分钟内从漏弹 12 个进步到全部弹对，且部分演示仿真场景由 AI 模型搭建。厘清智能白皮书给出三项真机结果——柠檬手内旋转 30 秒 30/30、黄瓜削皮 19/20、药盒条码扫描 8/10——以及 75 项任务中需要新增求解器的任务占比从首批 68% 降至第三批 24%；这些均为公司自报，目前代码尚不可查，也无第三方复现。
+一位个人开发者在 V2EX 分享了自己维护的 Open WebUI 分支「Open WebUI Pure」。该项目删除了 RAG、MCP、联网搜索、代码解释器、语音通话和 Ollama 专用集成以及相关依赖，保留原版 UI、聊天、生图、图片编辑、多用户和模型权限管理，默认使用 SQLite，并以单个 Python 进程运行。作者自述已自用三个多月，并给出镜像约 300MB、空载内存约 100MB、聊天或生图后约 113MB、启动约 1.6 秒的数据；这些数字均来自作者自述，没有第三方或代码层面的对比验证。项目已跟进到上游 v0.14.3，Docker Hub 提供 AMD64 和 ARM64 镜像；作者提醒，不要直接用原版的数据卷运行，因为数据库迁移历史已经分叉。
 
-rss · 新智元 · 12月26日 07:05
+rss · V2EX · 12月26日 14:17
 
-**「为何值得关注」** 它出现在 GPT-Ada 机器人演示之后不久，叠加“编程智能体参与搭建物理仿真”这一方向，因而具备选题时效性。但当前只有白皮书与开源预告，尚不足以判断平台是否达到团队所描述的效果，后续应看 LitchiCore 是否真正开源以及第三方能否复现三项真机结果。
+**「为何值得关注」** 作者称，Open WebUI 的依赖不断增加，而面向 NAS 自托管的轻量聊天客户端存在取舍空间；项目已跟进到上游 v0.14.3，并声明会持续同步修复，不过项目仍由个人维护，能否长期跟上上游无法由现有材料证实。
 
-**「可做角度」** 可做角度：以白皮书自报的“物理求解器复用曲线”为主线，梳理 75 项任务中需要新增求解器的比例从 68% 降至 24% 这一数据，追问它在更大任务集和开放社区中能否延续，并对照三项真机测试的边界——更换材料、设备或场景后是否仍然成立。
+**「内容切入点」** 可做角度：围绕“保留什么、删除什么”来梳理精简分支的边界。它放弃 RAG、MCP、语音等能力，只保留 UI 与聊天、生图、多用户这类基础功能，并说明镜像体积和内存数字都由作者自述；同时提示数据库迁移历史已经分叉，无法直接复用原版数据卷，属于升级或迁移前需要单独确认的现实成本。
 
-**标签**: `#机器人仿真`, `#具身智能`, `#智能体Agent`, `#开源预告`, `#白皮书`
+**标签**: `#Open WebUI`, `#开源项目`, `#自托管部署`, `#轻量化`, `#Docker`
 
 ---
 
 <a id="item-ai-creator-13"></a>
-### [OpenAI 招聘 AI 转型学院全球负责人](https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&amp;mid=2247973477&amp;idx=3&amp;sn=29d72d4dabfb4217b5244f6eae6b552e) ⭐️ 5.0/10
+### [开源 macOS 工具 Clerk：将 iPhone/Watch 语音备忘录同步到 Mac 后本地转写并生成会议纪要](https://www.v2ex.com/t/1267855#reply2) ⭐️ 5.0/10
 
-OpenAI 官网发布“AI 转型学院全球负责人”招聘，基本年薪 34.7 万至 40.5 万美元并附股权，需每周在旧金山到岗 3 天，岗位为个人贡献者且不背销售指标。其职责是围绕“AI 如何改变组织”开展研究、教学和公共讨论，覆盖企业、政府、学校与医疗机构，并以 OpenAI 自身为研究场域，同时计划培养能在组织内推动 AI 落地的“AI 整合者”。目前这仍是招聘启事中的学院设想，课程、时间表和实际成果尚未公布，直接影响主要面向相关研究者和企业管理者。
+作者在 V2EX 介绍其开源 macOS 工具“书记员（Clerk）”，采用 Apache 2.0 协议，当前版本为 v1.0.2。该工具沿用 iPhone / Apple Watch 原生“语音备忘录”，通过 iCloud 同步到 Mac 后在本地完成转写与说话人分离，生成“对话实录”和“会议总结”，也可选推送至飞书。作者列出的限制包括：仅支持 Apple Silicon Mac（M1–M4）与 macOS 14+，建议 16GB 以上内存、预留 10GB 磁盘，需开启 iCloud 同步，且因未做公证，首次启动可能需手动处理系统提示。作者以一段 8 分 56 秒的影视片段自测转写、角色归属与数字提取，尚无可复核的准确率数据。
 
-rss · 量子位 · 12月26日 03:30
+rss · V2EX · 12月26日 13:56
 
-**「为何值得关注」** OpenAI 此前已通过 OpenAI Academy 推出 AI 领导力课程，并设立前沿联盟和 AI 部署公司；此次招聘把范围从课程与部署进一步延伸到组织研究。但该学院尚未开课，实际影响仍待观察。
+**「为何值得关注」** 作者称 v1.0.2 补齐了任务取消、手动重总结 / 重推送、原始录音试听和 Tab 分离等实用功能，说明该项目仍在迭代；其转写与总结质量目前只有作者自测，缺少外部验证。
 
-**「内容切入」** 可做角度：拆解这份招聘启事中的岗位设定——一个不背销售 KPI 的个人贡献者，如何同时承担以 OpenAI 为试验场的研究、跨行业验证和培养“AI 整合者”的任务；同时把已明确的薪资、到岗要求和首年目标，与尚未确定的课程、时间表分开讲。
+**「内容角度」** 可做角度：把 Clerk 当作“复用现有苹果生态与本地模型”的工具测评样本，分别核对它针对的替代方案、硬件/存储与 iCloud 前提、API 费用与“仅本地模式”的隐私边界，并区分作者自测效果与仍需独立验证的转写、分人和纪要质量。
 
-**标签**: `#OpenAI`, `#AI组织转型`, `#高管教育`, `#招聘动向`, `#企业AI`
+**标签**: `#macOS`, `#开源工具`, `#语音转写`, `#会议纪要`, `#Apple Silicon`
 
 ---
 
 <a id="item-ai-creator-14"></a>
-### [openJiuwen AgentOS 上线轨迹诊断，可回查执行轨迹定位根因](https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&amp;mid=2247973477&amp;idx=2&amp;sn=9ea5d6f4950dfc15b428c8b8c8596e6f) ⭐️ 5.0/10
+### [独立开发者推出 BenchHub，聚合大模型评测并标注分数出处](https://www.v2ex.com/t/1267846#reply10) ⭐️ 5.0/10
 
-openJiuwen 的 RSI 原生 AgentOS 正式上线轨迹诊断能力。官方称该能力可从执行轨迹中评估交付、识别异常并回查原始步骤，输出带证据的归因结论和改进建议。流程包括轨迹摘要、任务解析、诊断分析、归因分析四个阶段。团队公布的 10 次诊断统计显示，诊断选区包含 139 至 3,853 个轨迹节点，耗时中位数约 11.2 分钟，Token 用量中位数约 294 万，占原任务用量的 12%至 77%。该功能目前需在设置中开启，且仅支持诊断开启后新产生的轨迹；其效果尚无独立验证。
+独立开发者 Maxwell 在 V2EX 分享了自行开发的 AI 评测聚合网站 BenchHub，称已收录约 2,600 个评测基准、2,100 多份评测报告、26,000 多条模型成绩和 53 家模型厂商资料。网站支持按基准或模型查询成绩、横向对比多个模型和来源，并强调每条分数可追溯到原始报告、同一模型的不同来源分数会分别保留、评测条件差异会尽量区分。项目目前由作者个人开发和承担服务器费用，网站免费但查看数据需注册登录；作者明确表示不做第三方跑分，也不做付费上榜或买排名。以上收录规模和功能均为开发者自述，尚无第三方验证或公开评论。
 
-rss · 量子位 · 12月26日 03:30
+rss · V2EX · 12月26日 13:18
 
-**「为何值得关注」** 这一能力被放进 openJiuwen 的 RSI 自演进闭环中，试图让任务复盘从人工翻日志转向基于原始证据的归因和 Skill 改进。但当前依据主要是厂商自述的案例与开销统计，实际效果和对不同任务场景的适用性仍待独立验证。
+**「为何值得关注」** 开发者把当前大模型评测中“同一模型、同一基准、换份报告分数不同”以及出处不透明的现象作为立项原因，选择聚合已公开报告并保留多份来源，而不是自行给出统一排名。这一做法能否改善评测可追溯性，仍取决于后续数据准确性和实际使用体验。
 
-**「可做角度」** 可做角度：以文中“Python 转 Rust”和“产品出厂审核”两个案例为切口，拆解轨迹诊断的四阶段如何把一次失败复盘沉淀为 Skill 更新，同时明确标注案例和开销数据均来自官方，尚无独立复现。
+**「内容角度」** 可做角度：评测榜单的出处透明度——围绕 BenchHub“每个分数可查来源、同一模型允许多个分数、区分评测口径”的设计，讨论聚合公开报告能在多大程度上帮助读者判断分数，同时区分作者的自述目标与尚待验证的数据准确性。
 
-**标签**: `#openJiuwen`, `#AgentOS`, `#轨迹诊断`, `#RSI`, `#Agent可观测性`
+**标签**: `#AI评测`, `#大模型基准`, `#独立开发`, `#信息聚合`, `#工具网站`
 
 ---
 
 <a id="item-ai-creator-15"></a>
-### [个人开发者上线免费在线国际象棋分析工具 ChessSolver，并开源远程 MCP Server](https://www.v2ex.com/t/1267868#reply0) ⭐️ 5.0/10
+### [用户称用 ChatGPT 修复极米 H1S 的投屏与卡顿问题](https://www.v2ex.com/t/1267836#reply4) ⭐️ 5.0/10
 
-个人开发者 tangxiaolv7 在 V2EX 分享了 ChessSolver：网页端无需登录，可在浏览器本地通过 WebAssembly 运行 Stockfish 计算最佳着法和局势评估，支持摆棋或粘贴 FEN。项目同时上线了免鉴权的远程 MCP Server（https://chesssolver.org/mcp），该服务基于 Cloudflare Workers 和 Streamable HTTP；作者称已提交至官方 MCP Registry（org.chesssolver/chesssolver-mcp），代码仓库为 github.com/docdonald/chesssolver-mcp。该服务提供 validate\_fen、analyze\_fen、best\_move 三个只读工具，底层使用 Lichess Cloud Eval 并以内置引擎作为备选，返回结果附带直达棋盘的 \#fen= 链接，作者表示 Cursor、Claude Desktop、VS Code 等支持远程 MCP 的客户端配置后即可使用。作者给出的动机是，大模型回答国际象棋残局时常给出错误甚至非法着法；目前还没有使用量、性能或稳定性数据可供核实。
+一篇 V2EX 帖文称，用户借助 ChatGPT 处理已停更的极米 H1S 投影仪的两个问题：无法投屏和偶发卡死。据作者描述，他向 ChatGPT 提供局域网内的投影仪 IP，先排查原厂投屏软件，确认无法解决后，再让它下载开源项目并修改兼容性；经过几轮对话，解决了“有声音无画面”、有画面又出现延迟等情况，并让 ChatGPT 自己编写测试程序和测试画面来验证。随后他又让 ChatGPT 对系统做精简，安装简化桌面并禁用系统更新、静默下载等后台程序，并公开了两个修改后的仓库：Wizzercn/aerial-tv 与 Wizzercn/android-tv-airplay-receiver。该帖为个人经验分享，未给出具体步骤、设备系统版本或第三方验证，影响范围主要是极米 H1S 等老设备用户。
 
-rss · V2EX · 12月26日 14:46
+rss · V2EX · 12月26日 11:40
 
-**「可做角度」** 可做角度：将 ChessSolver 当作“免鉴权远程 MCP 服务”的一个样本进行观察——它用 Cloudflare Workers 暴露公开只读工具，底层依赖 Lichess Cloud Eval 和内置引擎作为备选；值得追问的是，公开且无鉴权端点的限流与可用性如何保障，以及“纠正大模型非法着法”这一作者主张的实际效果如何，目前都缺少公开数据支撑。
+**「可做角度」** 可做角度：以“AI 编程助手接手厂商已停更设备”为线索，拆解这条帖子里可复现的部分（描述现象、让模型写验证测试、逐轮定位音画不同步）与仍属个人经验的部分（系统精简、禁用更新带来的风险、缺少版本与步骤记录），呈现为一个方法示例，而非效果承诺。
 
-**标签**: `#MCP`, `#开源项目`, `#国际象棋引擎`, `#AI 工具`, `#Cloudflare Workers`
+**标签**: `#ChatGPT`, `#AI 编程助手`, `#老设备改造`, `#Android TV`, `#开源项目`
 
 ---
 
 <a id="item-ai-creator-16"></a>
-### [开源 macOS 工具 Clerk：本地转写苹果语音备忘录并生成会议纪要](https://www.v2ex.com/t/1267855#reply2) ⭐️ 5.0/10
+### [开源 AI 地图智能体工作台 AgentScopeMap：对话查地点、对比路线、改地图风格](https://www.v2ex.com/t/1267830#reply0) ⭐️ 5.0/10
 
-作者在 V2EX 发布并开源了自用的 macOS 工具「书记员（Clerk）」，采用 Apache 2.0 协议，当前版本为 v1.0.2。它的思路是继续用 iPhone 或 Apple Watch 原生的「语音备忘录」录音，让录音经 iCloud 同步到 Mac 后自动在本地完成转写（Qwen3-ASR 1.7B 加 Qwen3-ForcedAligner 0.6B）和说话人分离，并为每条录音输出「对话实录」和「会议总结」两份文档；用户也可以选择把它推送成飞书云文档。作者说明的限制包括：仅支持 Apple Silicon Mac 和 macOS 14+，建议 16 GB 以上内存、预留 10 GB 磁盘（本地模型约 3.74 GB）；未做开发者公证，首次运行时可能需要手动执行 xattr 解除提示。AI 纠错与总结默认使用任何 OpenAI 兼容接口；作者称每次只需几毛钱，也可以改用「仅本地模式」做到零费用。效果部分目前只有作者自测：他用一段 8 分 56 秒的影视片段作为演示，未给出准确率、处理速度，也未说明隐私功能是如何实现的。
+作者在 V2EX 分享了以 MIT 协议开源的 AgentScopeMap。据其介绍，该项目用 Java 21、Spring Boot 3.5、AgentScope 2.1 与 MapLibre GL v5 搭建，把地图操作和对话式智能体结合起来，支持查询地点、选址和天气，用一句话同时对比驾车、公交、骑行、步行路线并绘制到地图上，按口令修改底图配色（例如“冬天风格”），以及跨会话记住常用地点。作者称，项目内置 5 套免底图 Key 的底图并支持暗色模式联动；地图坐标与路线数据会直接送到前端，只向大模型传摘要，以节省 token；单个会话的历史记录支持自动压缩和手动压缩。项目前后端分离，配置好大模型 Key 和高德 Key 后，可用 Docker Compose 启动。部分功能依赖高德接口；作者也表示，项目仍在持续完善中，暂缺性能、稳定性和第三方验证的信息。
 
-rss · V2EX · 12月26日 13:56
+rss · V2EX · 12月26日 11:35
 
-**「为何值得关注」** 材料显示这是作者近期开源、刚更新到 v1.0.2 的个人项目；这次更新补充了任务取消、手动重总结或重推送、录音试听和 Tab 分离等功能，但目前还没有第三方评测或使用反馈作为佐证。
+**「为何此刻值得注意」** 作者把这次开源描述为一次“重构并开源”，技术栈已换成 Java 21 + Spring Boot 3.5 + AgentScope 2.1 + MapLibre GL v5，说明这是已有项目的迭代版本，而不是从零开始的新项目。材料中没有给出用户规模、性能数据或与其他实现的对比，因此它目前的看点集中在工程实现和二次开发价值上，实际用起来是否稳定、好用仍有待验证。
 
-**「内容角度」** 可做角度：从“不造新 App，而是把系统语音备忘录、iCloud 同步和开源本地模型串成工作流”这一取舍出发，说明它的前提条件和实际门槛，包括 Apple Silicon、16 GB 内存、必须打开 iCloud 同步，以及未公证应用的手动放行步骤；同时指出演示素材是影视片段而不是真实会议，提示读者把它当作可复现的功能验证，而非性能结论。
+**「内容切入角度」** 可做角度：以“一句话改地图风格”和“跨会话记住常用地点”这两个具体交互为切入点，整理一篇“AI 地图 Agent 工具盘点 + 上手体验”类稿件，重点观察它把坐标、路线数据推给前端、只向大模型传摘要的分工方式，以及高德接口和底图 Key 的实际依赖情况；评测部分应区分作者自述和实测结果。
 
-**标签**: `#开源项目`, `#macOS`, `#本地语音转写`, `#会议纪要`, `#Apple生态`
+**标签**: `#开源项目`, `#AI Agent`, `#地图应用`, `#AgentScope`, `#MapLibre`
 
 ---
 
 <a id="item-ai-creator-17"></a>
-### [用户称用 ChatGPT 修复极米 H1S 投屏与卡顿，并公开两套修改后的投屏源码](https://www.v2ex.com/t/1267836#reply4) ⭐️ 5.0/10
+### [蚂蚁百灵宣布开源 Ling-3.3-flash](https://www.infoq.cn/article/2OXBHwpRX0p9QPiGV1Te?utm_source=rss&amp;utm_medium=article) ⭐️ 5.0/10
 
-一位用户称，家中早已停止维护的极米 H1S 投影仪长期无法投屏、偶发卡死；他通过多轮 ChatGPT 对话排查原厂投屏软件未果后，转向修改开源投屏项目，处理了有声音无画面、画面延迟等问题。帖中称 ChatGPT 自行编写测试程序并测试投屏画面来验证修复；他又用它给系统做精简与优化，包括安装简化桌面、禁用系统更新和静默下载等后台程序，并附上两个修改后的 GitHub 仓库：Wizzercn/aerial-tv 和 Wizzercn/android-tv-airplay-receiver。帖子未给出提示词、代码 diff 或性能数据，效果主要来自作者自述。
+InfoQ 报道称，蚂蚁百灵宣布开源 Ling-3.3-flash，并宣称其在复杂任务执行能力上接近前沿模型、Token 时延降低 50%。目前，可获得的条目只有标题和链接，正文为空，参数量、许可证、权重下载地址、基准测试与延迟测量方式均未提供，因此这两项说法仍属厂商主张，暂时无法核实。受影响的群体主要是关注开源模型、推理延迟与复杂任务执行的开发者。
 
-rss · V2EX · 12月26日 11:40
+rss · InfoQ 中文站 · 12月26日 17:54
 
-**「内容角度」** 可做角度：把这条帖子当作无明显性能数据的个人案例，讨论 AI 编程助手接手无维护开源项目时，哪些验证动作（如编写测试程序、构造测试投屏画面）能帮助确认修复，哪些结论仍需 diff、复现步骤和前后数据才能成立。
+**「可做角度」** 可做角度：先取得官方模型卡与代码仓库，逐一核对“比肩前沿模型”和“Token 时延降低 50%”的测试设置，包括对比基线、硬件环境、并发条件以及是否启用量化，再判断这些说法在什么条件下成立。
 
-**标签**: `#AI编程助手`, `#老设备改造`, `#Android TV`, `#开源项目`, `#AI应用案例`
+**标签**: `#开源模型`, `#蚂蚁百灵`, `#Ling-3.3-flash`, `#模型发布`, `#推理延迟`
 
 ---
 
 <a id="item-ai-creator-18"></a>
-### [智遨通宣布“天胜一号”3D 近存 GPGPU 芯片点亮](https://www.ithome.com/1/047/902.htm) ⭐️ 5.0/10
+### [韩国总统李在明力推全民 AI 服务 ModuAI](https://www.ithome.com/1/047/982.htm) ⭐️ 5.0/10
 
-新紫光集团旗下智遨通宣布，12 月 23 日其 3D 近存 GPGPU 芯片“天胜一号”在天津点亮，并称测试科目全部通过。该芯片采用四层 DRAM 与两层逻辑芯片垂直堆叠，架构最高支持八层堆叠，单芯存储容量可达 120GB，等效逻辑电路集成面积超过 2500 平方毫米。公司还称，该芯片不依赖 HBM3/HBM4、可采用相对落后的制造工艺，并面向万亿参数级大模型单机推理。不过，目前未披露第三方验证、实测性能、量产时间或客户信息，“全球首款”等表述均为公司主张。
+韩国总统李在明 12 月 26 日在 X 平台发文，为政府与民间合作推出的全民免费 AI 服务 ModuAI 造势，称国家命脉不能完全依赖他国民营企业。ModuAI 于 12 月 15 日上线，由 SK 电讯、Kakao 和 KT 三家财团分别提供服务，可通过 App、网页、电话、短信、即时通讯及 TV 等渠道使用。韩国政府计划明年投入约 2500 亿韩元，其中约 1700 亿韩元用于算力资源建设，项目至少持续至 2030 年；韩国副总理裴庆勋称其性能达到海外付费 AI 的 90%，这一说法尚缺独立验证。
 
-rss · IT HOME · 12月26日 07:59
+rss · IT HOME · 12月26日 14:00
 
-**「时机」** 现有材料显示，此次值得注意的变化是“天胜一号”已完成点亮并称测试通过，说明该 3D 近存计算路线进入了硅片测试阶段；但它对性能、量产和产业应用的实际影响仍未被证实。
+**「为何值得关注」** ModuAI 刚于 12 月 15 日上线，李在明又在 12 月 22 日国务会议和 12 月 26 日发帖中连续强调自主 AI，使这项服务从上线消息转为持续的政策表态。性能是否达到所称水平、预算能否延续至 2030 年仍有待观察。
 
-**「内容角度」** 可做角度：从“四层 DRAM + 两层逻辑芯片”的堆叠方式出发，解释它如何通过垂直互连和近存计算缓解大模型推理的“存储墙”，同时把已披露的点亮与测试信息同尚无实测数据、量产时间和客户验证的部分区分开。
+**「内容切入点」** 可做角度：从“不能把命脉交给他国民营企业”的表态切入，对照 ModuAI 由 SK 电讯、Kakao、KT 三家财团提供、明年约 2500 亿韩元预算并至少持续至 2030 年的安排，梳理公共 AI 服务在自主性、服务覆盖与可持续投入之间的张力，同时把“达到海外付费 AI 的 90%”标注为官方说法而非已验证结论。
 
-**标签**: `#3D堆叠`, `#近存计算`, `#GPGPU`, `#国产AI芯片`, `#芯粒先进封装`
+**标签**: `#主权AI`, `#韩国AI政策`, `#ModuAI`, `#国家算力`, `#AI公共政策`
 
 ---
 
 <a id="item-ai-creator-19"></a>
-### [Open WebUI Pure：删减功能的精简分支，镜像约 300MB](https://www.v2ex.com/t/1267860#reply0) ⭐️ 4.0/10
+### [厘清智能发布 Litchi World 白皮书，计划开源 LitchiCore](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&amp;mid=2652752305&amp;idx=1&amp;sn=d1488d691fb6b0623f313a9bd344d5da) ⭐️ 4.0/10
 
-开发者发布 Open WebUI 的精简分支 Open WebUI Pure，删除了 RAG、知识库、Ollama 专用集成、MCP、联网搜索、代码解释器、语音通话等功能及相关依赖，保留原版 UI、聊天、生图、图片编辑和多用户与模型权限管理，默认使用 SQLite 并以单 Python 进程运行。作者自测镜像约 300MB、空载内存约 100MB、聊天和生图后约 113MB、启动约 1.6 秒，并称项目已自用三个多月、跟进到上游 v0.14.3；Docker Hub 提供 AMD64 与 ARM64 镜像。作者说明目标是给在 NAS 上部署纯 API 聊天客户端的用户使用，同时提醒不要直接用原版数据卷运行，因为数据库迁移历史已经分叉。
+厘清智能发布面向 Physical AI 的多尺度物理仿真平台 Litchi World 白皮书，并称 LitchiCore 将很快开源，后续逐步发布 Litchi-Forge、Litchi-Agora 与 Litchi-Pangea。白皮书自报三项真机结果：柠檬手内旋转 30 次测试全部完成、黄瓜削皮 20 次完成 19 次、药盒条码扫描 10 次完成 8 次；白皮书还列出 75 项任务中需新增求解器的任务占比从首批 68% 降至第三批 24%。这些数据和“agentic simulator”能力目前主要来自公司白皮书，报道指出尚无已发布代码或独立验证结果，其从城市到指尖的 The Litchi Run 完整流程也仍在建设中。
 
-rss · V2EX · 12月26日 14:17
+rss · 新智元 · 12月26日 07:05
 
-**「为何值得关注」** 作者表示该分支已跟进上游 v0.14.3，并会持续同步上游修复，这回应了精简分支常担心的落后于上游问题；但体积与内存数据均为作者自测，尚无独立验证。
+**「为何值得关注」** 报道称，该白皮书发布于 OpenAI 公布 GPT-Ada 机器人实验的第二天，并引用团队说法称，近几代前沿模型进展让他们把原本预计 2028 年考虑的方向提前尝试。目前可确认的是白皮书与开源预告已经出现，跨本体、跨场景部署效果和开源可用性尚未验证。
 
-**「内容角度」** 可做角度：以“砍功能换体积”为线索，梳理精简分支保留与删除的功能清单，并重点讨论作者提示的数据卷迁移分叉——数据库迁移历史分叉后，从原版切换过来或想回退都需要额外处理，这是轻量部署选择中的实际代价。
+**「内容切入角度」** 可做角度：聚焦“agentic simulator”如何让编程智能体参与补写物理求解器，而不只讲机器人演示；以白皮书自报的 75 项任务中新增求解器占比从 68% 降至 24% 为核心数据，同时注明这是分批次任务的结果、代码尚未开源且缺少第三方验证。
 
-**标签**: `#Open WebUI`, `#开源项目`, `#自荐`, `#轻量部署`, `#NAS`
+**标签**: `#具身智能`, `#机器人仿真`, `#Physical AI`, `#智能体`, `#开源预告`
 
 ---
 
 <a id="item-ai-creator-20"></a>
-### [V2EX 用户分享让 ChatGPT 回顾一年对话写年终信的提示词](https://www.v2ex.com/t/1267859#reply0) ⭐️ 4.0/10
+### [V2EX 推广帖：一款在浏览器本地处理的老照片修复工具](https://www.v2ex.com/t/1267879#reply0) ⭐️ 4.0/10
 
-V2EX 用户 CallmeDredd 转发了 Twitter 用户 @real\_kai42 分享的一段提示词，并把它发给 ChatGPT。这段提示词要求 ChatGPT 回顾这一年的聊天为使用者写一封年终信，内容由 AI 自定，不必刻意讨好，也不限定于最近对话。发帖者称，信把一年里一些看似不相关的事情联系起来，并包含他自己快忘掉的细节，从长期旁观者视角重新认识自己体验奇妙。这些属于个人体验描述，帖中未给出具体对话内容或效果验证。
+作者在 V2EX 发布带“\[推广\]”标注的帖子，介绍自建的老照片修复网站 plixsa.com。帖子称，模型在浏览器内本地推理，照片无需上传服务器，支持老照片修复、黑白照片上色以及划痕与污渍处理。作者表示，上色模型被压缩到 4.28 MB，首次处理耗时从 40 多秒降到几秒。该工具无需登录、不限次数，可免费下载 720P 无水印结果；另有付费的云端深度修复服务可输出 2K，但这一档需要上传照片。模型性能与修复效果均来自作者自述，帖中未提供模型名称、代码或第三方评测，免费档与付费档的实际质量都无法核实。
 
-rss · V2EX · 12月26日 14:17
+rss · V2EX · 12月26日 16:55
 
-**「时间点」** 发布于 2026 年 12 月下旬，正逢年终总结与回顾的时段，这类提示词容易直接拿来试一试；但材料只支持这是一次个人分享，没有证据表明它代表模型或产品能力的变化，也没有关于适配性或效果的验证。
+**「可做角度」** 可做角度：把这款工具作为案例，讨论浏览器端本地推理在隐私敏感照片场景中的取舍：本地处理避免了上传，却依赖用户自己的设备算力；作者也承认，付费云端档才会处理破损较重或需要 2K 输出的情况。同时要说明，帖子只给出了耗时和模型体积等自述数据，缺少可复现的对比。
 
-**「内容角度」** 可做角度：把这段提示词原文当作模板呈现，重点放在它设置的几条约束上，包括“不必刻意讨好我，也不必为了安慰而安慰”“不要局限于最近的聊天”“结构、长度由你决定”，再结合发帖者所说“把不相关的事情联系到一起”的主观感受，讨论这类长期回顾式提示词依赖哪些前提，比如聊天记录是否足够多、是否在同一会话或账号下；同时标注这是个人体验，效果因人而异。
-
-**标签**: `#提示词`, `#ChatGPT`, `#年终总结`, `#AI 陪伴`, `#个人体验`
+**标签**: `#老照片修复`, `#浏览器端AI推理`, `#图像上色`, `#隐私本地处理`, `#个人项目推广`
 
 ---
 
 <a id="item-ai-creator-21"></a>
-### [AgentScopeMap：开源 AI 地图智能体工作台](https://www.v2ex.com/t/1267830#reply0) ⭐️ 4.0/10
+### [个人分享：将《毛选》相关著作整理成可接入 Agent 的知识库](https://www.v2ex.com/t/1267873#reply6) ⭐️ 4.0/10
 
-作者在 V2EX 分享并开源了地图 AI 智能体工作台 AgentScopeMap，项目采用 MIT 协议，技术栈包括 Java 21、Spring Boot 3.5、AgentScope 2.1 与 MapLibre GL v5。按作者描述，它可查询地点与天气、对比多种出行路线，并用自然语言调整地图样式，还支持跨会话记忆常用地点。项目面向想试用或二次开发地图智能体的人，作者称配置大模型和高德 Key 后可用 Docker 启动；目前项目仍在完善，材料未提供用户规模或稳定性验证。
+V2EX 用户 cs1707 发帖称，他把 100 多本《毛选》原著及研究著作、25 个分析框架（如调查研究、矛盾分析、持久战三阶段、弹钢琴工作法等）整理成名为“毛选智慧”的知识库 Brain，并提供 hipohipo.ai 接入链接。帖子将其定位为面向逆境决策和反内耗的思考框架，称接入 AI 后可查询原文出处、做深度研究并推演具体决策，但未说明知识库如何构建、如何检索、如何接入模型以及如何处理版权。
 
-rss · V2EX · 12月26日 11:35
+rss · V2EX · 12月26日 15:29
 
-**「内容角度」** 可做角度：从 AgentScopeMap 将地图坐标和路线数据直接交给前端、只向大模型发送简短摘要这一设计切入，结合其 MIT 开源代码，梳理 AI 地图类应用如何控制 Token 消耗与会话上下文长度，并注意区分作者自述和实际实现效果。
+**「为何值得注意」** 作者把分享时点放在其称为“教员诞辰 133 周年”的日期，这是此次发布的直接由头；材料未显示该知识库已有可验证的更新、评测或使用数据。
 
-**标签**: `#开源项目`, `#AI智能体`, `#地图应用`, `#AgentScope`, `#MapLibre`
+**「内容角度」** 可做角度：把这类由“经典文本 + 方法论框架”组成的知识库当作个人 RAG 案例，追问这 25 个框架如何与原文对应、引用出处如何定位、接入不同模型后的检索效果如何，以及大量著作的版权合规如何处理，而不只是复述作者的解读。
+
+**标签**: `#AI知识库`, `#Agent`, `#RAG`, `#个人项目`, `#毛选`
 
 ---
 
 <a id="item-ai-creator-22"></a>
-### [蚂蚁百灵开源 Ling-3.3-flash，宣称 Token 时延降低 50%](https://www.infoq.cn/article/2OXBHwpRX0p9QPiGV1Te?utm_source=rss&amp;utm_medium=article) ⭐️ 4.0/10
+### [ChessSolver：浏览器端国际象棋分析站与免鉴权远程 MCP 服务](https://www.v2ex.com/t/1267868#reply0) ⭐️ 4.0/10
 
-InfoQ 于 2026 年 12 月 26 日发布报道，称蚂蚁百灵开源了模型 Ling-3.3-flash，并在标题中给出两项主张：复杂任务执行表现比肩前沿模型，Token 时延降低 50%。但除标题外，当前材料未提供正文内容，也缺少对比基线、评测方法、模型规格、许可证与开源地址等细节。目前尚不足以核实这些说法是否成立，也无法判断“前沿模型”具体指哪些模型，以及该时延降幅在什么条件下测得。
+开发者 tangxiaolv7 在 V2EX 分享 ChessSolver：一个无需登录的浏览器端国际象棋分析站，用户在网页摆棋或粘贴 FEN 后，由 WebAssembly 版 Stockfish 在本地计算最佳着法与局势评估，适合复盘、残局研究或核对走法变化。作者同时表示已用 Cloudflare Workers 搭建免鉴权的远程 MCP Server，提供 validate\_fen、analyze\_fen、best\_move 三个只读工具，底层使用 Lichess Cloud Eval 并以内置引擎兜底，结果附带可直达棋盘的 \#fen= 链接。MCP 代码已在 GitHub 开源，作者称已提交官方 MCP Registry（org.chesssolver/chesssolver-mcp），但现有材料未独立验证是否被收录。按作者说明，Cursor、Claude Desktop、VS Code 等支持远程 MCP 的客户端可直接配置 URL 使用。
 
-rss · InfoQ 中文站 · 12月26日 17:54
+rss · V2EX · 12月26日 14:46
 
-**「可做角度」** 可做角度：把这条消息当作“信息不足的开源模型公告”案例，梳理读者在看到“比肩前沿模型”“Token 时延降低 50%”时应当追问的具体项，包括对比基线与测试条件、评测集与评测方式、开源许可证和权重是否公开、可复现的推理配置；只用已有材料，不替厂商补充结论。
+**「可做角度」** 可做角度：以 ChessSolver 为例，拆解一个免鉴权公开 MCP 服务的最小形态——三个只读工具、Lichess Cloud Eval 加内置引擎兜底，以及返回结果附棋盘链接，说明它如何把模型容易出错的 FEN 校验和局面评估交给外部工具。
 
-**标签**: `#开源模型`, `#蚂蚁百灵`, `#Ling-3.3-flash`, `#推理时延`, `#信息不足`
+**标签**: `#MCP`, `#开源项目`, `#国际象棋`, `#Cloudflare Workers`, `#个人项目`
 
 ---
 
 <a id="item-ai-creator-23"></a>
-### [第三方估算 Grok 单次训练硬件成本约 2.44 亿美元，马斯克仅回复“Bullseye”](https://www.ithome.com/1/047/920.htm) ⭐️ 4.0/10
+### [InfoQ 转述：GitHub 推出跨设备 AI 代理会话的代理主机协议（待核实）](https://www.infoq.cn/article/GeEhzOEaxCUVyulsa04K?utm_source=rss&amp;utm_medium=article) ⭐️ 4.0/10
 
-金融科技公司 Fintool 创始人尼古拉斯·布斯塔曼特根据马斯克披露的 22 万块英伟达 GB300、连续训练 20 天、3.6 万亿参数等信息，估算 Grok 单次训练的自有硬件成本约为 2.44 亿美元。他按总计约 1.056 亿 GPU 小时、每 GPU 小时 2.31 美元的自有硬件成本计算，并称若参照甲骨文每 GPU 小时 18 美元的公开报价，同等算力的租赁费用约为 19 亿美元，但现实中无法直接按该价格租到 22 万块互联 GPU。他还参照 SpaceX 与谷歌的云服务协议外推，估算这些 GPU 若不用于训练而对外出租，机会成本约为 12 亿美元；马斯克仅在帖子下回复“Bullseye”，未说明认可哪一项数字，也未披露实际训练账单。
+InfoQ 的这条条目目前只包含一句转述的标题，称 GitHub 推出面向跨设备 AI 代理会话的代理主机协议，正文区域仅有“点击查看原文”。条目中未提供 GitHub 官方公告、代码仓库、协议规范文档或第三方佐证，因此无法确认该协议的覆盖范围、发布时间是正式发布还是预告、支持哪些设备与代理，也无法判断它对开发者和普通用户的实际影响。
 
-rss · IT HOME · 12月26日 08:38
+rss · InfoQ 中文站 · 12月26日 10:00
 
-**「为何值得关注」** 在马斯克披露 22 万块 GB300、约 20 天训练 3.6 万亿参数循环模型后，外界开始用公开单价反推超大规模训练的开销；目前可核对的是估算口径和马斯克的简短回应，而非官方成本数据或实际账单。
+**「为何现在值得注意」** 如果这一发布属实，它可能属于平台层面的接口变化，值得开发者关注；但当前没有材料支持这一判断，实际变化与影响都尚未证实。
 
-**「内容切入角度」** 可做角度：把 2.44 亿美元和 19 亿美元两个数字拆回“1.056 亿 GPU 小时 × 每 GPU 小时单价”的计算过程，说明自有硬件成本与云服务报价为何不能直接等同于实际训练账单，并注明马斯克只回复“Bullseye”，且未确认具体数字。
+**「内容切入角度」** 可做角度：先把这条线索当作待核实的线索，回溯 GitHub 官方公告与规范文档；如果暂时查不到原始出处，就只记录“仅有标题、无正文转述”这一事实，不做延伸解读。
 
-**标签**: `#Grok`, `#训练成本估算`, `#英伟达GB300`, `#马斯克`, `#算力经济`
+**标签**: `#GitHub`, `#AI 代理`, `#协议与标准`, `#跨设备会话`, `#开发者工具`
 
 ---
 
 <a id="item-ai-creator-24"></a>
-### [Dataify 推出面向 AI Agent 的 Web API：搜索、正文提取与站点发现](https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&amp;mid=2247973477&amp;idx=1&amp;sn=c1c383bc162c44b13d354d201cc17646) ⭐️ 3.0/10
+### [博客介绍用本地 LLM 配合 LibreOffice 给书籍清单分类](https://joho-todai.com/libreoffice-local-llm-calc-classify-writer-edit/) ⭐️ 4.0/10
 
-量子位文章介绍 Dataify 的 AI Web API，称其把 Search（搜索）、Extract（提取）、Map（站点发现）三项能力封装成 Agent 可直接调用的工具：Search 在设置 extract\_content=true 时可在返回结果中一并带回网页正文；Extract 支持传入任意 URL，按需提取 Markdown、原始 HTML、清洗后 HTML 与页面外链；Map 通过起始 URL 及 domain\_filter、limit、sitemap 等参数发现站内页面，并可配合 MCP 与 Skills 接入现有工作流。文章还提到 Cloudflare Radar 的 2026 年互联网年度回顾设有专门章节讨论 AI Agent 与爬虫带来的流量变化，以及 Dataify 此前与华为云在云基础设施和算力资源方面的合作。文中未给出可核验的性能指标或价格、配额信息，所谓“实测”只是厂商控制台返回结果的截图演示，整体带有明显产品推广性质，文末提供了免费测试入口和积分领取方式。
+一篇日文个人博客介绍了把本地 LLM 接入 LibreOffice 的用法：在 Calc 中用公式为读书清单里的每本书判断类型，在 Writer 中润色文字。文章举出的具体痛点是，给读书记录逐本查类型并手动录入比较费时，作者称自己用表格软件公式省去了这道工序。但公开的正文只有一句引导语，未说明使用的本地模型、接入方式、公式的具体写法或实际效果，因此这些做法目前无法核实，更像个人教程素材而非可验证的产品或性能信息。
 
-rss · 量子位 · 12月26日 03:30
+rss · 情报の灯台 / Joho no Todai · 12月26日 16:57
 
-**「时机」** 文章把 Agent 的数据需求从训练阶段延伸到推理与执行阶段，强调实时、可追溯的网页数据是 Agent 主动获取新知识的前提；这一判断与文中引用的 Cloudflare 年度回顾对 Agent 流量的关注相呼应。但就目前材料看，除厂商自述的功能演示外，尚没有独立验证或可对比的基线数据来判断该接口相对既有抓取方案的实际差异。
+**「可做角度」** 可做角度：把“用 Calc 公式调用本地 LLM 给书籍分类”当作一个待验证的办公自动化设想，先了解作者使用的模型、接入路径与分类准确度，再决定是否值得复现。
 
-**「内容角度」** 可做角度：围绕“厂商称 Agent 需要一条稳定的实时网页数据通道”与“本文只给控制台截图、不给可核验指标”之间的落差，整理读者评估这类 AI 网页数据服务时应追问的清单——文中列出的准确性、完整性、相关性、可追溯性、时效性与唯一性六个维度，以及公开数据用于 AI 训练和商业活动的授权与隐私边界、Token 成本是否会因正文清洗而下降，并明确标注哪些说法目前只有厂商一方依据。
-
-**标签**: `#AI Agent`, `#网页数据API`, `#信息提取`, `#内容营销`, `#工具链`
+**标签**: `#本地LLM`, `#LibreOffice`, `#办公自动化`, `#表格公式`, `#个人教程`
 
 ---
 
 <a id="item-ai-creator-25"></a>
-### [课程页面“Compilers for Machine Learning”仅列出讲师 George Hotz](https://10-411.com/) ⭐️ 3.0/10
+### [Dataify 面向 Agent 推出 AI Web API，整合搜索、网页提取与站点发现](https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&amp;mid=2247973477&amp;idx=1&amp;sn=c1c383bc162c44b13d354d201cc17646) ⭐️ 3.0/10
 
-一个名为“Compilers for Machine Learning”的页面目前只列出标题和讲师 George Hotz，没有任何课程时间、平台、大纲、价格或报名方式等细节。因此，目前无法核实这是正式发布的课程公告，还是仅为占位页面。对机器学习编译器感兴趣的开发者暂时无法据此判断课程是否开放、何时开始或面向什么基础的人。
+量子位在 2026 年 12 月 26 日的文章中介绍了 Dataify 面向 AI Agent 的 AI Web API。文章称，常规可调用 Search（搜索）、Extract（网页提取）和 Map（站点发现）三项能力：Search 支持通过 unique\_id=search\_web、max\_results、country、language 等参数调用，并可设置 extract\_content=true 让其同时返回网页正文；Extract 支持传入任意 URL 并提取 Markdown、原始 HTML、清洗后的 HTML 以及页面外链；Map 支持 domain\_filter、limit、sitemap 等参数。文章还称，这套接口可配合 MCP 和 Skills 接入现有 Agent 工作流，并开放了免费测试入口。不过，文中将上述能力描述为 Dataify 官方提供的信息，未给出可复核的实测数据；文章在提到“一组基础网络与性能指标”后，没有呈现具体数值。
 
-rss · Lobsters · 12月26日 11:55
+rss · 量子位 · 12月26日 03:30
 
-**标签**: `#机器学习编译器`, `#课程教育`, `#George Hotz`, `#信息不足`
+**「为何值得关注」** 文章以安全厂商 Cloudflare 的 2026 年互联网年度回顾将“The Agentic Internet”单列一章为背景，提出 Agent 的数据需求正从训练阶段延伸到推理与执行阶段。这一需求判断有现实针对性，但 Dataify 接口的实际质量、稳定性与性能仍只有厂商说法，缺少独立验证。
+
+**「可做角度」** 可做角度：以这篇厂商介绍为样本，梳理 Agent 获取实时网页数据时“搜索、正文提取、站点发现”三类接口各自解决什么问题，以及要判断它是否可靠，还需要哪些可复核的测试条件和结果。
+
+**标签**: `#AI Agent`, `#Web API`, `#实时网页数据`, `#厂商宣传`, `#数据抓取`
 
 ---
 
 <a id="item-ai-creator-26"></a>
-### [水果配色小游戏征集“三次盲猜”提示设计反馈](https://www.v2ex.com/t/1267882#reply0) ⭐️ 3.0/10
+### [V2EX 招聘帖：AI 伴侣平台招募「作品美化 Agent 工程师」，18–35K 纯远程](https://www.v2ex.com/t/1267857#reply0) ⭐️ 3.0/10
 
-作者在 V2EX 分享了一款浏览器水果配色小游戏 Color Match Game 中文版，手机和电脑都能玩，且无需登录。玩家拖动色相、饱和度、明度三个滑杆来匹配果皮颜色，匹配度达到 90% 即可过关；由于水果表面有籽、高光和阴影，游戏在水果下方放了一个纯色圆点来显示果皮底色，方便玩家对照。经典模式会实时显示分数，切到“三次盲猜”后需要提交才知道结果，作者正征集盲猜时是否保留底色圆点的反馈。游戏开发和介绍文案都用到了 Codex。
+一则 V2EX 招聘帖显示，某「AI 伴侣/互动叙事平台」正在招募作品美化 Agent 工程师，目标是让不会写代码的作者通过对话生成并局部修改作品游玩界面（HTML、CSS、正则）。岗位职责包括让 Agent 理解作品题材并生成适配桌面与手机的主题界面、支持多轮对话局部修改且可撤回与回退历史版本、在剧情驱动状态栏变化时保持界面不破版，以及沉淀可复用的组件与皮肤规范。要求候选人具备 HTML/CSS/TypeScript 与 React 或 Vue 功底、做过让大模型生成界面的 Agent 产品，熟悉工具调用与结构化输出，并能解决“只改指定部分而非整页重写”的问题；SillyTavern（酒馆）生态、低代码编辑器或 AI 生图经验为加分项。帖子标注薪资 18–35K、每月 5 号发薪并有季度奖金，纯远程，面试需提交相关 Agent 作品并完成美化 Agent 试题，算力成本可报销；帖中未给出公司名称，也没有已发布产品或可核实的技术细节。
 
-rss · V2EX · 12月26日 18:41
+rss · V2EX · 12月26日 14:08
 
-**「可做角度」** 可做角度：围绕“三次盲猜”模式的提示节奏做交互拆解——隐藏实时分数后，底色圆点究竟是在降低挫败感，还是会提前泄露答案，以及把它放到第几次提交时给出更合适。
+**「可做角度」** 可做角度：把这条招聘当作一份产品需求清单来读——「Agent 生成网页界面」被拆成了读懂作品题材、高精度主题生成、多轮局部编辑与版本回滚、运行时状态变化下不破版、组件与皮肤规范沉淀几个具体能力点，可以据此讨论对话式前端生成在局部修改和稳定性上的工程难点；同时需要说明这只是招聘方的岗位描述，尚无公开产品验证这些能力是否已实现。
 
-**标签**: `#独立开发`, `#Codex`, `#小游戏`, `#色彩匹配`, `#前端`, `#社区分享`
+**标签**: `#招聘信息`, `#AI Agent`, `#AI 生成前端界面`, `#SillyTavern 生态`, `#AI 互动叙事`
 
 ---
 
 <a id="item-ai-creator-27"></a>
-### [V2EX 分享《毛选》知识库 Brain，供接入 Agent](https://www.v2ex.com/t/1267873#reply6) ⭐️ 3.0/10
+### [开发者自荐海外 AI 视频平台 Highsfield，功能仍在优化](https://www.v2ex.com/t/1267832#reply0) ⭐️ 3.0/10
 
-作者在 V2EX 分享将 100 多本《毛选》相关书籍和 25 个核心框架整理为 hipohipo.ai 上的知识库 Brain「毛选智慧」，并公开链接供接入 Agent 使用。材料未提供代码仓库、评测数据或使用效果，书籍数量与框架质量均来自作者自述。其使用场景是让 AI 查询原文出处、做研究或辅助推演决策。
+开发者 nightfade23 在 V2EX 发帖介绍自己正在做的面向海外市场的 AI 视频生成平台 Highsfield，列出 AI 文生视频、图生视频、Seedance 2.5 视频生成，以及视频创意与 Prompt 参考等方向，并附上体验地址 highsfield.com。帖中说明生成效果、操作体验和网站性能仍在持续优化，邀请读者试用并从功能、交互设计和生成效果等方面提建议。全文属于早期自荐，未给出上线或版本时间、定价、可用性状态、生成样例或第三方验证，因此对创作者和开发者的实际影响目前无法判断。
 
-rss · V2EX · 12月26日 15:29
+rss · V2EX · 12月26日 11:35
 
-**「可做角度」** 可做角度：以该帖为案例，观察个人把书籍与框架打包成可接入 Agent 的知识库这一做法，并区分作者自述的整理规模与尚不可验证的检索、研究效果。
+**「可做角度」** 可做角度：以这条自荐帖为线索，对照它列出的功能方向与实际公开信息之间的差距（缺样例、缺定价、缺可用性说明），做一期“如何判断一个早期 AI 视频工具现在值不值得试”的核查清单，等 Highsfield 公开生成样例或收费信息后再补全具体判断。
 
-**标签**: `#知识库`, `#RAG`, `#Agent 应用`, `#个人项目`, `#V2EX 分享`
+**标签**: `#AI 视频生成`, `#产品自荐`, `#Seedance`, `#早期产品`, `#低优先级`
 
 ---
 
 <a id="item-ai-creator-28"></a>
-### [V2EX 用户分享自制的 Vibe Coding 16 型人格测试：20 题、免费、免登录](https://www.v2ex.com/t/1267869#reply0) ⭐️ 3.0/10
+### [V2EX 用户分享播客转录工具 transcribepod.app](https://www.v2ex.com/t/1267828#reply0) ⭐️ 3.0/10
 
-一位 V2EX 用户在“分享创造”板块发布了自己花一周做的 Vibe Coding 主题人格测试网站（vbti.memoryit.dev），共 20 道题、约 2 分钟完成，免费且打开即测，无需登录，测完生成一张可保存的结果卡。测试按四个维度划出 16 种类型：I/E（主场 vs 拓荒，用 AI 提效自己已会的活还是跨界做新东西）、P/A（亲驾 vs 智驾，步步微操还是交代完放手）、M/L（饱和 vs 精算，资料与模型拉满还是精控上下文按需切换）、C/V（源码 vs 体感，必须看懂逻辑还是能跑通就行）。作者贴出了自己的结果卡，并邀请其他用户测完在帖子里贴结果、讨论准不准。这属于个人趣味项目，作者未提供题目设计、信效度或评测依据。
+V2EX 用户 guaguaguaxia1 发帖分享了自己做的播客转录产品 transcribepod.app，帖子只附了网址和一句功能说明，称其可以转录各大平台的播客，适合一站式学习播客和学英语。帖中未提及转录技术方案、准确率、具体支持哪些平台、价格、是否可用等可验证细节，也没有提供第三方测评或用户反馈。该帖发布于 12 月 26 日，目前没有收到社区评论。
 
-rss · V2EX · 12月26日 14:58
+rss · V2EX · 12月26日 11:07
 
-**「可做角度」** 可做角度：把 4 组维度的命名本身当作切入点——“亲驾 vs 智驾”“饱和 vs 精算”“源码 vs 体感”描述的是不少人在使用 AI 编程时确实存在的习惯差异，可以逐条对照自己日常的操作方式，看这套归类能否对上号；同时明确说明它是作者个人做的一周小项目，没有经过任何信效度检验，仅供娱乐性自我归类，而非能力评估。
+**「可做角度」** 可做角度：这是一条信息量很低的独立开发产品分享，与其把它当作工具推荐，不如做成一份“试用前的检查清单”，列出读者面对这类播客转录站时最需要确认的问题：转录技术、准确率、支持的平台范围、价格与免费额度、实际可用性。核心张力在于：帖子标题说“做了个产品”，但正文只有一句话和链接；这些缺口本身可以整理成内容，同时必须说明，目前尚未得到任何验证。
 
-**标签**: `#Vibe Coding`, `#人格测试`, `#个人项目/自荐`, `#V2EX`, `#AI 协作习惯`
+**标签**: `#播客转录`, `#AI工具`, `#独立开发`, `#信息不足`, `#V2EX`
 
 ---
 
 <a id="item-ai-creator-29"></a>
-### [非科班程序员自述学 AI 编程半年投入 2 万元、赚约 500 元](https://www.v2ex.com/t/1267833#reply17) ⭐️ 3.0/10
+### [Product Hunt 上架「Google Stitch Skills」条目，尚无可核实细节](https://www.producthunt.com/products/stitch-by-google) ⭐️ 3.0/10
 
-一位非科班程序员在 V2EX 发帖称，自己今年 5 月开始学习 AI 编程、8 月注册第一个域名，靠 Adsterra 赚了约 20 美元，10 月做 AI 视频站收到第一笔 9.9 美元收入。他称本月上线的四个站各有点击上千次、日 UV 达三位数，但对传统 SaaS 领域能否靠 AI 切入仍存疑，并向网友请教 AI 图片、音乐、3D 模型和视频等出海变现方向。上述投入与收入数字均来自楼主自述，未经核实。
+Product Hunt 上出现了一个名为「Google Stitch Skills」的条目，其宣传语只有一句「Give AI coding agents the power of Google Stitch」，条目发布于 2026 年 12 月 25 日，作者署名为 Shivam👾。除这句宣传语和指向讨论页、外部链接的两个链接外，条目没有附带代码仓库、文档、发布说明或作者背景信息。因此，目前无法确认这个技能（skill）具体有什么能力、支持哪些 AI 编程代理、何时上线，以及它是 Google 官方发布还是第三方作品；标题里的「Google Stitch」字样本身也不构成官方背书的证据。对关注 AI 编程代理以及 UI 生成工作流的人来说，这个条目目前可核实的信息不足以支撑进一步判断。
 
-rss · V2EX · 12月26日 11:36
+rss · Product Hunt · 12月25日 19:48
 
-**「内容角度」** 可做角度：把这个自述当作单一个体样本，梳理“学习 AI 编程—建站—广告变现”链条中时间投入、资金成本与首笔收入之间的落差，并明确标注数字未经核实，不将其外推为行业结论。
+**「可做角度」** 可做角度：把这条 Product Hunt 条目当作一个观察「名称暗示官方来源」如何影响注意力的例子，说明当条目只提供一句宣传语、没有仓库或发布说明时，标题中的「Google Stitch」容易被误读为官方动作；只有在外部链接指向真实仓库或官方公告后，才具备可写性。
 
-**标签**: `#AI编程`, `#独立开发`, `#副业变现`, `#出海建站`, `#社区讨论`
+**标签**: `#Google Stitch`, `#AI coding agents`, `#UI generation`, `#Product Hunt`, `#unverified tooling`
 
 ---
 
 <a id="item-ai-creator-30"></a>
-### [Highsfield：面向海外市场的 AI 视频生成平台推广帖](https://www.v2ex.com/t/1267832#reply0) ⭐️ 3.0/10
+### [FrontierAI4S 首轮实验：科研智能体 48 小时自主改进 20 项任务](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&amp;mid=2652752305&amp;idx=3&amp;sn=594335c5628f0d3edf3128f58e545121) ⭐️ 2.0/10
 
-作者在 V2EX 发帖推广自己正在开发的、面向海外市场的 AI 视频生成平台 Highsfield，并附上体验地址。帖中列出的功能方向包括 AI 文生视频与图生视频、Seedance 2.5 视频生成、AI 视频创意与 Prompt 参考，以及短视频、产品展示和社交媒体内容创作等场景。作者表示正在持续优化生成效果、操作体验和网站性能，邀请 V 友体验，并征求产品功能、交互设计和生成效果方面的建议。帖子未给出定价、发布时间、技术实现、生成样例或第三方评测，也没有评论可参考。
+新智元报道称，CMU、Duke、UW、UIUC、NIH、Ai2、NVIDIA 等机构的研究者构建了 FrontierAI4S 评测基准，首批开放的 20 项科学任务由 Claude Fable 5.2 和 GPT-6 Astra 驱动的科研智能体各用一张 H100、限时 48 小时、合计约 4 万美元完成共 40 次自主实验。报道称，Fable 的平均归一化得分为 0.423，GPT-6 为 0.356，均低于 0.5 的前沿参考水平；在分项任务中，Fable 有 7 项、GPT-6 有 3 项超过各自的前沿参考方法。文中以晶体生成、托卡马克控制和量子纠错为例介绍智能体自主设计的算法路线，并称团队已开源实验环境和首批算法。模型名称、得分与“突破”说法均来自项目方与报道，所给材料未提供独立复核，也未说明这些算法能否在真实实验或装置中得到验证。
 
-rss · V2EX · 12月26日 11:35
+rss · 新智元 · 12月26日 07:05
 
-**「内容角度」** 可做角度：以这条自主推广帖为例，讨论独立开发者发布 AI 视频生成产品时，仅列出功能方向和体验地址、缺少生成样例与定价信息，会让读者难以判断产品实际能力；并梳理哪些信息（如样例视频、支持的模型与调用方式、费用与限制）会更有助于读者评估。
+**「为何值得关注」** 这类评测把讨论从“AI 能否完成科学任务”推进到“AI 能否自主选择方向并迭代算法”；而首轮仅有 40 次实验，“48 小时 7 项突破”仍只是基准内分项得分超过参考线的结果，尚不足以证明现实科学发现。
 
-**标签**: `#AI视频生成`, `#产品发布`, `#独立开发者`, `#推广帖`, `#Seedance`
+**「内容角度」** 可做角度：把“48 小时 7 项突破”还原为基准测试语言，逐项说明它只是在 20 项任务中有 7 项超过该任务的前沿参考线，并非 7 项现实科学突破；再结合前 12 小时贡献约八成增益、最后 12 小时同 100 美元收益仅约为最初二十分之一等数据，讨论自动化科研的收益递减与外部验证缺口。
+
+**标签**: `#AI科研智能体`, `#FrontierAI4S`, `#科学基准`, `#夸大宣传`, `#待核实`
 
 ---
 
 <a id="item-ai-creator-31"></a>
-### [开发者在 V2EX 分享播客转录网站 transcribepod.app，未给出模型或效果信息](https://www.v2ex.com/t/1267828#reply0) ⭐️ 3.0/10
+### [量子位招聘编辑、主笔、主编（含实习），覆盖 AI 产业、财经、产品三方向](https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&amp;mid=2247973477&amp;idx=4&amp;sn=ff617f2e0ba9737fd757c3658cb43924) ⭐️ 2.0/10
 
-一名开发者在 V2EX 的“分享创造”版块发帖，推荐自己制作的网站 transcribepod.app。帖子只包含链接和一句功能描述，宣称该网站可以转录各大平台的播客，适合“一站式学习各种播客、学习英语”。帖中没有说明使用了什么模型或技术方案，也没有提到价格、支持的平台与语言范围、转录准确率，或任何演示与效果证据。发帖时间为 2026 年 12 月 26 日。
+2026 年 12 月 26 日，量子位发布编辑类岗位招聘启事，开放 AI 产业、AI 财经商业、AI 产品三个报道方向，岗位覆盖编辑、主笔、主编各层级，均为全职，工作地点在北京中关村；社招按能力匹配层级，校招面向应届毕业生，接受实习且可转正。三个方向分别要求跟进芯片、AI Infra、云计算等基建层进展，跟踪创投与上市公司财报，以及评测 AI 应用与手机、PC、XR、车机等终端新品。应聘者需将简历发送至 zhaopin@qbitai.com，并附科技行业代表作品。该启事是量子位自身的组织招聘信息，不含 AI 技术、产品或行业数据的实质变化。
 
-rss · V2EX · 12月26日 11:07
+rss · 量子位 · 12月26日 03:30
 
-**「内容角度」** 可做角度：以这条自荐帖为样本，梳理用户在选择 AI 播客转录工具时通常需要哪几项可验证信息（例如模型来源、计费方式、支持平台与语言、准确率或样张），并说明当这些信息缺位时，读者实际无法判断什么。
+**「内容角度」** 可做角度：把这份招聘启事当作观察 AI 媒体报道分工的一个样本。招聘启事为三个方向分别列出了具体的知识门槛：看得懂 GPU 与训练架构、读得懂财报和股权结构、熟悉终端厂商的体验方法论。我们可以据此讨论 AI 内容生产正从只解读技术进展扩展到基建、资本和终端三个方向，以及这种分工对编辑能力提出了什么要求，但不据此判断招聘规模或行业整体趋势。
 
-**标签**: `#播客转录`, `#语音转文字`, `#独立开发`, `#AI 工具`, `#V2EX`
+**标签**: `#招聘信息`, `#量子位`, `#AI媒体`, `#内容行业动态`, `#非新闻线索`
 
 ---
 
 <a id="item-ai-creator-32"></a>
-### [InfoQ 文章标题追问元宝搜索的基础设施水平，正文暂不可得](https://www.infoq.cn/article/CrVallmuqpOvyiz984ft?utm_source=rss&amp;utm_medium=article) ⭐️ 3.0/10
+### [课程页面 10-411：机器学习编译器，讲师 George Hotz](https://10-411.com/) ⭐️ 2.0/10
 
-InfoQ 于 2026 年 12 月 26 日发布一篇由陈姚戈署名的文章，标题以提问形式讨论腾讯元宝搜索在 AI 搜索基础设施方面的水平。当前获取到的条目只有标题和“点击查看原文”占位符，正文、数据、技术细节与官方披露来源均缺失。因此目前无法核实元宝搜索做了哪些基础设施改动，也无法区分官方主张与第三方评测，相关性能说法均无依据。
+一条 RSS 条目指向课程页面「10-411: Compilers for Machine Learning」，页面上目前标注的讲师为 George Hotz。除讲师姓名外，该条目没有给出课程大纲、开课时间、授课平台或报名方式等可验证信息。它涉及机器学习编译器这一技术方向，以及可能关注该课程的学习者；目前尚不清楚该页面是否代表新的开课安排。
 
-rss · InfoQ 中文站 · 12月26日 15:42
+rss · Lobsters · 12月26日 11:55
 
-**标签**: `#AI搜索`, `#腾讯元宝`, `#搜索基础设施`, `#内容缺失`, `#待核实`
+**「可做角度」** 可做角度：先到原页面核实该课程是否公布了课程大纲、开课时间或授课形式；在核实之前，只呈现「目前页面仅有讲师姓名」这一信息缺口，不把 George Hotz 的参与直接当作课程内容或质量的证据。
+
+**标签**: `#机器学习编译器`, `#课程信息`, `#George Hotz`, `#信息不足`
 
 ---
 
 <a id="item-ai-creator-33"></a>
-### [Google Stitch Skills 上架 Product Hunt，仅有一句宣传语](https://www.producthunt.com/products/stitch-by-google) ⭐️ 3.0/10
+### [Videodance 推广帖称聚合多款 AI 视频模型并推出 Unlimited 年付](https://www.v2ex.com/t/1267842#reply0) ⭐️ 2.0/10
 
-Product Hunt 上出现名为“Google Stitch Skills”的条目，页面描述只有一句：“Give AI coding agents the power of Google Stitch”，也就是宣称让 AI 编程代理能够使用 Google Stitch。该条目由 Shivam👾 发布，发布时间为 2026 年 12 月 25 日。页面没有提供发布细节、功能说明、代码仓库、价格或使用限制，也暂无可核实的演示与技术证据，因此目前无法判断它的实际能力和形态；相关人群主要是关注 AI 编程代理与设计工具衔接的开发者。
+作者在 V2EX 发布带有 \[推广\] 标识的帖子，介绍自家 AI 视频与图片工作台 Videodance。帖中称其聚合文生视频、图生视频、首尾帧、参考生成、视频编辑和延长等环节，并可在首页切换 Seedance 2.6、Kling V4、MiniMax H3、Wan 2.7、Muse Video 2 等模型。作者还称近期上线 Unlimited 年付方案，支持生成前显示预计积分、任务失败自动退回积分，但未给出年付、月付或积分包的具体价格，相关内容均为作者自述。
 
-rss · Product Hunt · 12月25日 19:48
+rss · V2EX · 12月26日 12:27
 
-**「内容角度」** 可做角度：以这条 Product Hunt 条目为样本，讨论设计工具接入 AI 编程代理的话题热度与实际信息缺口。可明确区分已发生的事实和尚未证实的影响：条目已上线，但只有一句宣传语，缺少版本、功能范围、代码仓库和价格等信息，可用来示范如何在缺少证据时判断一则产品发布是否值得报道。
+**「为何现在值得关注」** 目前可确认的节点是作者称刚上线 Unlimited 年付方案，并表示仍在打磨队列体验和出片速度；由于缺少可独立核实的定价、限制和性能信息，这些变化对读者的实际影响尚不明确。
 
-**标签**: `#Google Stitch`, `#AI 编程代理`, `#设计工具`, `#Product Hunt`, `#产品发布`
+**「内容角度」** 可做角度：以这条推广帖为案例，讨论“模型聚合 + 年付订阅”类 AI 视频工作台的核心承诺——模型版本、积分退回规则与 Unlimited 的适用限制——以及缺少第三方评测时还需要哪些信息才能判断。
+
+**标签**: `#推广帖`, `#AI视频生成`, `#模型聚合平台`, `#订阅制`, `#无独立验证`
 
 ---
 
 <a id="item-ai-creator-34"></a>
-### [8GB 显存笔记本运行「Qwen4」的实测：仅有一句翻译示例](https://joho-todai.com/qwen4-8gb-vram-laptop-local-translation-tools-web-development/) ⭐️ 3.0/10
+### [V2EX 推广帖售卖 Codex/ChatGPT“防降智”本地客户端，月费 50 元](https://www.v2ex.com/t/1267863#reply0) ⭐️ 1.0/10
 
-一篇博客宣称，在 8GB 显存的笔记本上本地运行「Qwen4」，用于翻译、工具开发和 Web 制作。正文只给出一句可核对的具体内容：让模型翻译一封德语邮件，其中提到修理费为 1249.50 欧元；文中称这类工作一年前会交给 Claude。材料没有提供模型的具体版本、量化方式、实际显存占用、推理速度或质量对比，也没有官方公告或代码仓库支持，因此「Qwen4」这一型号本身无法从现有信息中确认。
+2026 年 12 月 26 日，V2EX 用户 yebnl7 发帖推广自制的“本地防降智客户端”，称支持 Mac 与 Windows，宣称可降低触发“降智”的概率、实时显示账号状态、纯本地运行且不经第三方中转，并支持接入常用 AI 编程工具。收费为 50 元/月，按月激活码、自首次激活起算，交易走闲鱼，另有 QQ 群与 QQ 号作为咨询渠道。帖中未给出技术原理、演示或第三方验证材料，面向的是使用 Codex/ChatGPT 的开发者。
 
-rss · 情报の灯台 / Joho no Todai · 12月26日 15:39
+rss · V2EX · 12月26日 14:20
 
-**「可做角度」** 可做角度：以这条只有一句翻译示例的“8GB 显存跑 Qwen4”实测为样本，说明判断消费级硬件本地推理类内容时，哪些信息缺失会直接影响可信度，例如模型版本、量化格式、显存峰值、速度和翻译质量对比。
+**「内容切入」** 可做角度：把这条推广帖当作样本，讨论“降智”这类社区说法为什么难以验证：帖中只有效果宣称（如“长期保持满血状态”），没有原理说明、测试方法或可复现的对照；读者可以据此判断，哪些宣称需要什么证据才能成立。
 
-**标签**: `#本地大模型推理`, `#消费级硬件`, `#Qwen`, `#事实核查`, `#内容可信度`
+**标签**: `#推广`, `#ChatGPT`, `#Codex`, `#不可验证主张`, `#灰色工具`
 
 ---
 
 <a id="item-ai-creator-35"></a>
-### [报道称科研智能体 48 小时 7 项突破，关键成绩尚无法核实](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&amp;mid=2652752305&amp;idx=3&amp;sn=594335c5628f0d3edf3128f58e545121) ⭐️ 2.0/10
+### [V2EX 推广帖叫卖 0.006 元/张的 gpt-image 生图额度](https://www.v2ex.com/t/1267861#reply16) ⭐️ 1.0/10
 
-新智元一篇报道称，CMU、Duke、UIUC、Ai2、NVIDIA 等机构的研究者构建了 FrontierAI4S 基准，覆盖 20 项科学任务，并让两款科研智能体在单张 H100、48 小时限制下自主开展实验；报道称其中一款在 7 项任务上超过前沿参考方法。报道给出平均得分 0.423 对 0.356、约 4 万美元总成本，以及晶体生成、托卡马克控制和量子纠错等案例细节。但文中提到的 Claude Fable 5.2、GPT-6 Astra 等模型名称与各项成绩均无法从所给材料核实，正文还有截断和“只选了 0 个问题”等明显笔误，相关结论应视为未经证实。
-
-rss · 新智元 · 12月26日 07:05
-
-**「内容角度」** 可做角度：以这篇报道为样本，做一期“AI 科研突破新闻如何核实”的拆解，围绕其宣称的 20 项任务、48 小时 40 次实验、7 项超越前沿等关键数字，逐项区分报道中的说法与尚缺少论文、评测记录或独立复现的部分。
-
-**标签**: `#科学AI`, `#自动化科研`, `#基准评测`, `#未证实信息`, `#夸大标题`
-
----
-
-<a id="item-ai-creator-36"></a>
-### [量子位发布 AI 产业、AI 财经、AI 产品三方向编辑招聘启事](https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&amp;mid=2247973477&amp;idx=4&amp;sn=ff617f2e0ba9737fd757c3658cb43924) ⭐️ 2.0/10
-
-量子位于 2026 年 12 月 26 日发布编辑部招聘启事，面向 AI 产业（芯片、AI Infra、云计算）、AI 财经（创投与财报）、AI 产品（应用与硬件终端）三个方向，开放主编、主笔、编辑三个层级，涵盖社招与校招，校招接受实习且可转正。岗位均为全职，工作地点在北京中关村，应聘需将简历与代表作品发送至 zhaopin@qbitai.com。文中还称截至 2025 年，其微信公众号订阅用户超过 260 万，全网用户超过 700 万，日均阅读量 200 万以上；这些数据由招聘方自行公布，尚未经过第三方核实。该启事属于招聘宣传信息，未包含模型、产品或技术层面的新事实。
-
-rss · 量子位 · 12月26日 03:30
-
-**「可做角度」** 可做角度：把这份招聘启事当作 AI 媒体岗位分工的样本，观察它如何把内容岗位按“基建层—资本层—终端落地”拆成三个方向，以及各方向对应的技术理解、财报解读、终端体验等能力要求。至于这算不算行业用人趋势的信号，仅凭一则招聘启事还不足以判断。
-
-**标签**: `#招聘`, `#AI媒体`, `#内容创作`, `#宣传信息`
-
----
-
-<a id="item-ai-creator-37"></a>
-### [V2EX 用户分享用 Gemini 做的 Telegram 斗地主机器人](https://www.v2ex.com/t/1267872#reply1) ⭐️ 2.0/10
-
-V2EX 用户 Astrian 发帖分享，称自己借着 Google「送重置」的机会用 Gemini（帖中称“哈基米”）做了一个斗地主小游戏，并提供 Telegram bot 链接。作者提醒，由于 Telegram 桌面客户端存在 bug，且自己未针对大屏做过调试，目前最好在手机上打开。帖子只有链接和这句使用提示，没有说明实现方式、模型使用情况、可用性或使用者规模。
-
-rss · V2EX · 12月26日 15:28
-
-**「内容角度」** 可做角度：如果要跟进，可关注这类“随手做出来”的 Telegram 小游戏在桌面端和大屏适配上的实际成本，以及作者所说 Google「送重置」具体指什么；但帖子只有一句使用提示，成稿前需要向作者求证或自行实测。
-
-**标签**: `#个人项目`, `#Gemini`, `#Telegram Bot`, `#vibe coding`, `#低信息量分享`
-
----
-
-<a id="item-ai-creator-38"></a>
-### [V2EX 推广帖称提供 0.006/张 的 gpt-image 生图服务](https://www.v2ex.com/t/1267861#reply16) ⭐️ 2.0/10
-
-V2EX 出现一条标注为“\[推广\]”的帖子，发帖者附上第三方站点 damaomao.cc 的链接，称注册并留下 ID 可获赠 50 张生图额度，并称该站提供 0.006/张 的 gpt-image 生图，另有“原生 4k 通道”与 gemini-nano-banana-3 可选。帖子未给出原始公告、技术细节、定价来源或服务合规性说明，价格数字与模型名称均无第三方印证。对潜在使用者而言，关键的不确定项是实际可用性、额度与计费规则是否如宣传所述。
+2026 年 12 月 26 日，V2EX 上有一条标注为\[推广\]的帖子，作者 lscho 推广一个名为 damaomao.cc 的站点，宣称其 gpt-image 生图价格为 0.006 元/张，并称注册后留下 ID 可获赠 50 张生图额度。帖文还宣称同时提供“原生 4k 通道”和“gemini-nano-banana-3”选项。正文只有一条外链，没有实测价格、模型来源、服务条款或第三方证据；因此，这些价格和通道说法目前只是推广方的单方面宣称。受影响的是寻找低价生图 API 或代理的开发者和小型使用者。
 
 rss · V2EX · 12月26日 14:18
 
-**「内容切入」** 可做角度：把这条明确标注“\[推广\]”的帖子当作样本，梳理第三方 API 中转站低价生图宣传中哪些信息可核实（如注册赠送额度的规则）、哪些缺失（如 0.006/张 的定价来源与实际通道），并提示读者在试用前需要确认哪些条款。
+**「可做角度」** 可做角度：以这条推广帖为例，梳理读者在接触低价生图代理时应核对哪些信息，例如报价口径（单价是否含税、是否计入失败请求）、模型和通道的真实来源，以及充值、退款和额度有效期条款；暂不判断该站点本身是否可信。
 
-**标签**: `#推广内容`, `#AI生图`, `#API中转站`, `#价格促销`, `#V2EX`
-
----
-
-<a id="item-ai-creator-39"></a>
-### [Videodance 作者在 V2EX 推广视频图片模型聚合工作台，并称近期上线 Unlimited 年付](https://www.v2ex.com/t/1267842#reply0) ⭐️ 2.0/10
-
-V2EX 用户 dhx920 发布带\[推广\]标记的帖子，介绍自己做了半年的 Videodance：一个把文生视频、图生视频、首尾帧、参考生成、视频编辑和延长等环节放进同一工作台的产品，并列出 Seedance 2.6、Kling V4、MiniMax H3、Wan 2.7、Muse Video 2 等可切换模型。帖子称最近新增 Unlimited 年付方案，但年付价格、额度与限制未在可见正文中说明；作者还提到生成前可预览预计积分、任务失败自动退回。以上均为作者自述，帖子未提供官方来源或可独立核实的细节，受影响场景是常做短视频、广告分镜与角色动作的素材制作者。
-
-rss · V2EX · 12月26日 12:27
-
-**「为何此时值得注意」** 作者称 Unlimited 年付方案是“最近刚上”，这是帖子里唯一的时间性变化；但价格、额度和适用条件没有给出，也没有第三方信息可以核对，所以目前能确认的只是产品新增了面向高使用量用户的付费选项这一自述。
-
-**「内容切入角度」** 可做角度：以这篇自我推广帖为样本，讨论 AI 视频制作中“生成图片、图片生成视频、视频编辑各用一个网站、各充一次值”的分散体验如何被聚合类工作台当作卖点，同时对照指出，该帖没有给出可核实的模型接入情况、年付价格与稳定性信息，作为区分产品宣传与可验证事实的一个案例。
-
-**标签**: `#产品推广`, `#AI视频工具`, `#模型聚合`, `#V2EX`, `#低可信度`
-
----
-
-<a id="item-ai-creator-40"></a>
-### [V2EX 推广贴列多家云厂商与 AI 模型折扣，仅留私聊联系方式](https://www.v2ex.com/t/1267874#reply0) ⭐️ 1.0/10
-
-V2EX 用户发布一条推广贴，列出阿里云、腾讯云、华为云国内站 7 折，谷歌云 GCP 65 折，AWS 新号 65 折且老号无需迁移可 85 折，腾讯云国际 55 折，以及阿里云、腾讯云、华为云国际 65 折；同时给出阿里、腾讯、火山 CDN 的报价均为 3900U/P，并称 AWS 全球节点 CDN 加速 1 折、AI 模型低至 4 折、火山国际 7 折。原帖仅罗列折扣数字，未给出任何官方公告、合同主体、适用条件或第三方证据，联系与成交方式只有 Telegram 私聊 @Tiangua7。所需资质、折后价格、可用区与时长等关键信息无法从材料中核实，目标读者是考虑云服务或 AI 模型调用成本的开发者。
-
-rss · V2EX · 12月26日 15:34
-
-**「可做角度」** 可做角度：把这条帖子当作案例，讨论云服务与 AI 模型折扣信息中“折扣数字很具体、来源却完全不透明”的落差：可对照各厂商官网公开定价与代理资质要求，说明读者在按别人给出的折扣价谈价前，应核实哪些内容（合同主体、发票、账号归属、是否需要迁移）；这里提出的是一份核查清单，并不判断该贴真假。
-
-**标签**: `#推广广告`, `#云服务折扣`, `#AI 模型调用`, `#无来源信息`, `#噪音`
+**标签**: `#推广信息`, `#AI 生图代理`, `#API 转售`, `#低可信度`, `#广告噪音`
 
 ---
 {% endraw %}
