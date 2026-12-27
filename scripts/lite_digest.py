@@ -34,11 +34,14 @@ from src.scrapers.collector import SourceCollector, sub_source_label
 from src.storage.manager import StorageManager
 
 CN_TZ = timezone(timedelta(hours=8))
-CJK_RE = re.compile(r"[\u3400-\u9fff\uf900-\ufaff\u3040-\u30ff\uac00-\ud7af]")
+CJK_RE = re.compile(r"[\u3400-\u9fff\uf900-\ufaff]")
+KANA_HANGUL_RE = re.compile(r"[\u3040-\u30ff\uac00-\ud7af]")
 LETTER_RE = re.compile(r"[A-Za-z\u3400-\u9fff]")
+REPO_NAME_RE = re.compile(r"^[\w.-]+/[\w.-]+$")
+PLACEHOLDER_RE = re.compile(r"^(comments?|read more|continue reading|\d+ comments?|link|source)$", re.I)
 
 TOPIC_BATCH = 80
-TRANSLATE_BATCH = 20
+TRANSLATE_BATCH = 15
 ABSTRACT_CHARS = 320
 DEDUP_ABSTRACT_CHARS = 200
 
@@ -49,12 +52,12 @@ TRANSLATE_SYSTEM = (
     "already in Chinese, keep it unchanged. Do not summarize, omit or add "
     "information. Return valid JSON only."
 )
-TRANSLATE_USER = """Translate every item below into Simplified Chinese.
+TRANSLATE_USER = """Translate every item below into Simplified Chinese. Keep the entries in the exact same order as the input.
 
 {items}
 
-Return a JSON object with one entry per input index:
-{{"translations": [{{"i": 0, "title": "...", "summary": "..."}}, ...]}}
+Return a JSON object with one entry per input item, in input order:
+{{"translations": [{{"title": "...", "summary": "..."}}, ...]}}
 
 Respond with valid JSON only."""
 
@@ -70,12 +73,18 @@ def raw_abstract(item: ContentItem, limit: int = ABSTRACT_CHARS) -> str:
         text = str(item.metadata.get("summary") or item.metadata.get("description") or "")
     text = re.sub(r"\s+", " ", text).strip()
     text = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", text)
+    if PLACEHOLDER_RE.match(text.strip()):
+        return ""
     return text[:limit]
 
 
 def is_chinese(text: str) -> bool:
     if not text:
         return True
+    # Japanese kana / Korean hangul must always be translated, even when
+    # kanji makes up most of the characters.
+    if KANA_HANGUL_RE.search(text):
+        return False
     letters = LETTER_RE.findall(text)
     if not letters:
         return True
@@ -191,8 +200,11 @@ async def translate_foreign(
 
     for i, item in enumerate(items):
         abstract = abstracts.get(i, "")
-        if is_chinese(item.title) and is_chinese(abstract):
-            translated[i] = {"title": item.title, "summary": abstract}
+        title = item.title.strip()
+        # Pure "owner/repo" identifiers are not prose and should stay as-is.
+        is_repo_name = bool(REPO_NAME_RE.match(title)) and not KANA_HANGUL_RE.search(title)
+        if is_repo_name or (is_chinese(title) and is_chinese(abstract)):
+            translated[i] = {"title": title, "summary": abstract}
         else:
             todo.append(i)
 
@@ -201,14 +213,14 @@ async def translate_foreign(
     for start in range(0, len(todo), TRANSLATE_BATCH):
         batch_idx = todo[start:start + TRANSLATE_BATCH]
         lines = []
-        for i in batch_idx:
-            lines.append(f"[{i}] Title: {items[i].title}\n    Summary: {abstracts.get(i, '')[:ABSTRACT_CHARS]}")
+        for pos, i in enumerate(batch_idx):
+            lines.append(f"[{pos}] Title: {items[i].title}\n    Summary: {abstracts.get(i, '')[:ABSTRACT_CHARS]}")
         try:
             response = await client.complete(
                 system=TRANSLATE_SYSTEM,
                 user=TRANSLATE_USER.format(items="\n\n".join(lines)),
                 temperature=0.1,
-                max_tokens=4096,
+                max_tokens=8192,
             )
             result = parse_json_response(response)
             entries = result.get("translations") if result else None
@@ -218,21 +230,26 @@ async def translate_foreign(
 
         mapped: dict[int, dict[str, str]] = {}
         if isinstance(entries, list):
-            for entry in entries:
+            for pos, entry in enumerate(entries):
                 if not isinstance(entry, dict):
                     continue
-                idx = entry.get("i")
+                # Models may return 0-based batch indices, global indices, or no
+                # index at all. Prefer an explicit index, fall back to position.
+                idx = entry.get("i", entry.get("index", entry.get("idx")))
                 if isinstance(idx, int) and not isinstance(idx, bool) and idx in batch_idx:
-                    title = str(entry.get("title") or "").strip()
-                    summary = str(entry.get("summary") or "").strip()
-                    if title:
-                        mapped[idx] = {"title": title, "summary": summary}
+                    target = idx
+                elif pos < len(batch_idx):
+                    target = batch_idx[pos]
+                else:
+                    continue
+                title = str(entry.get("title") or entry.get("translated_title") or "").strip()
+                summary = str(entry.get("summary") or entry.get("translated_summary") or "").strip()
+                if title:
+                    mapped[target] = {"title": title, "summary": summary}
 
         for i in batch_idx:
-            if i in mapped:
-                translated[i] = mapped[i]
-            else:
-                translated[i] = {"title": items[i].title, "summary": abstracts.get(i, "")}
+            translated[i] = mapped.get(i, {"title": items[i].title, "summary": abstracts.get(i, "")})
+        console_log(console, f"  translate: {len(mapped)}/{len(batch_idx)} mapped")
 
     return [translated[i] for i in range(len(items))], len(todo)
 
